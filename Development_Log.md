@@ -956,3 +956,36 @@ A preliminary improvement plan has been established. No changes to the original 
 
 **Next step:**  
 Develop a structured usability testing plan, participant consent documentation, test scenarios and questionnaires.
+
+---
+
+---
+
+## Entry 3.03 – Usability Testing Methodology and Documentation
+
+**Date:** 1 December 2026
+
+**Objective:**  
+Establish a structured and repeatable usability testing methodology to evaluate the original and revised RAFI North Sydney prototypes.
+
+**Actions completed:**
+- Developed a structured usability test plan.
+- Defined three representative participant tasks with measurable success criteria.
+- Prepared participant information and consent documentation.
+- Developed a standardised moderator observation sheet.
+- Prepared a System Usability Scale (SUS) questionnaire and qualitative feedback questions.
+- Established an Excel-based results workbook to calculate and compare usability metrics.
+- Defined participant confidentiality and evidence storage procedures.
+
+**Evidence:**
+- `Assessment_3_Evidence/01_Baseline/Usability_Test_Plan.md`
+- `Assessment_3_Evidence/02_Participant_Testing/`
+
+**Rationale:**  
+A consistent testing methodology supports meaningful comparison between prototype versions. Combining quantitative usability metrics with qualitative observations allows design decisions to be justified using evidence rather than subjective preference.
+
+**Outcome:**  
+Usability testing documentation has been prepared. Participant recruitment and baseline testing remain pending.
+
+**Next step:**  
+Conduct baseline technical audits covering accessibility, responsiveness, performance and security.
