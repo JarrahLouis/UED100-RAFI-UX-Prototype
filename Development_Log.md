@@ -927,3 +927,32 @@ The Assessment 3 development environment has been established without modifying 
 
 **Next step:**  
 Review and formally document Assessment 2 feedback and establish a structured improvement plan.
+
+---
+
+---
+
+## Entry 3.02 – Assessment 2 Feedback Review and Improvement Planning
+
+**Date:** 1 December 2026
+
+**Objective:**  
+Establish a structured improvement plan based on the feedback received for Assessment 2.
+
+**Actions completed:**
+- Reviewed lecturer feedback across all four Assessment 2 marking criteria.
+- Identified eight areas for improvement, designated F01–F08.
+- Created a Feedback Response Matrix documenting proposed improvements and their justification.
+- Established a reference system to link feedback, usability findings, recommendations, implementation and validation evidence.
+
+**Evidence:**  
+`Assessment_3_Evidence/01_Baseline/Assessment_2_Feedback_Response.md`
+
+**Rationale:**  
+A structured feedback response plan ensures that prototype refinements address identified shortcomings rather than relying solely on subjective design preferences. Establishing traceable references supports transparent evaluation and evidence-based decision-making.
+
+**Outcome:**  
+A preliminary improvement plan has been established. No changes to the original prototype have been made.
+
+**Next step:**  
+Develop a structured usability testing plan, participant consent documentation, test scenarios and questionnaires.
