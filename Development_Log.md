@@ -899,3 +899,31 @@ Preserve:
 - Lighthouse audit results.
 
 ---
+
+---
+
+# Assessment 3 – Testing, Validation and Prototype Refinement
+
+## Entry 3.01 – Project Setup and Version Control
+
+**Date:** 30 November 2026
+
+**Objective:**  
+Establish a separate development environment for Assessment 3 while preserving the original Assessment 2 prototype as a baseline for comparative evaluation.
+
+**Actions completed:**
+- Duplicated the Assessment 2 project into a separate ASS3 workspace.
+- Retained the original source code, multimedia assets, wireframes, testing evidence and Git history.
+- Established a structured directory for Assessment 3 testing and evaluation evidence.
+- Verified the existing Git repository and remote configuration.
+- Created a dedicated `assessment-3` branch from baseline commit `15d5789`.
+- Configured Git exclusions to protect confidential participant testing evidence.
+
+**Rationale:**  
+Maintaining a separate working environment preserves the original prototype and supports reliable before-and-after comparisons. Incremental version control will provide a transparent record of development decisions and respond to Assessment 2 feedback regarding the frequency and documentation of Git commits.
+
+**Outcome:**  
+The Assessment 3 development environment has been established without modifying the original prototype.
+
+**Next step:**  
+Review and formally document Assessment 2 feedback and establish a structured improvement plan.
