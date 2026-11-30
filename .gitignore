@@ -1,0 +1,10 @@
+# Assessment 3 - Confidential participant evidence
+Assessment_3_Evidence/02_Participant_Testing/
+
+# Temporary Microsoft Office files
+~$*.docx
+~$*.xlsx
+
+# Operating system files
+.DS_Store
+Thumbs.db
