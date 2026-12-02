@@ -8,3 +8,5 @@ Assessment_3_Evidence/02_Participant_Testing/
 # Operating system files
 .DS_Store
 Thumbs.db
+# Original high-resolution photographic assets
+/Original_Media/
