@@ -1061,3 +1061,32 @@ Baseline participant testing has been completed. The results support further dev
 
 **Next step:**  
 Consolidate lecturer feedback, technical findings and participant feedback into a prioritised findings and recommendation matrix.
+
+---
+
+## Entry 3.06 – Findings and Recommendation Matrix
+
+**Date:** 2 December 2026
+
+**Objective:**  
+Translate lecturer feedback, technical evaluation findings and participant usability results into a prioritised development specification.
+
+**Actions completed:**
+- Consolidated findings from the three evaluation sources.
+- Established twelve traceable development recommendations.
+- Defined implementation priorities and validation methods.
+- Established measurable comparative evaluation targets.
+- Defined the proposed development sequence and scope.
+- Established guiding principles addressing both functional usability and experiential quality.
+
+**Evidence:**  
+`Assessment_3_Evidence/04_Design_Improvements/Findings_and_Recommendation_Matrix.md`
+
+**Rationale:**  
+The baseline evaluation demonstrated that strong technical performance and successful task completion do not necessarily establish the commercial effectiveness of a restaurant website. The revised development strategy therefore prioritises visual engagement, content adequacy and perceived professionalism while preserving existing usability strengths.
+
+**Outcome:**  
+An evidence-based development specification has been established to guide prototype refinement.
+
+**Next step:**  
+Commence visual identity, multimedia and restaurant experience improvements.
