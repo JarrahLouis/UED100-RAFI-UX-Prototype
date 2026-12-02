@@ -8,7 +8,7 @@
   <meta name="description"
     content="Explore the RAFI North Sydney UX prototype featuring a responsive restaurant menu, direct reservation navigation and an accessible demonstration enquiry form." />
 
-  <title>RAFI North Sydney | Menu</title>
+  <title>RAFI North Sydney | Restaurant &amp; Bar</title>
 
   <!-- Link to our CSS stylesheet -->
   <link rel="stylesheet" href="style.css" />
@@ -84,8 +84,70 @@
      JavaScript adds collapsing functionality.
      ========================================== -->
 
-    <h1 class="visually-hidden">RAFI North Sydney</h1>
-    
+
+    <!-- ==========================================
+         ASSESSMENT 3 - ENTRY 3.07.5
+         Immersive photographic hero section
+         Recommendations: R01, R03, R04
+         ========================================== -->
+
+    <section class="hero" aria-labelledby="hero-heading">
+
+      <!-- Responsive, locally hosted photography -->
+      <picture class="hero-picture">
+        <source
+          media="(max-width: 767px)"
+          srcset="Assets/Images/rafi-hero-mobile.webp"
+          width="800"
+          height="533"
+        />
+
+        <img
+          src="Assets/Images/rafi-hero.webp"
+          alt=""
+          width="1920"
+          height="1280"
+          fetchpriority="high"
+          loading="eager"
+        />
+      </picture>
+
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+
+        <p class="hero-eyebrow">
+          RAFI &middot; NORTH SYDNEY
+        </p>
+
+        <h1 id="hero-heading">
+          Good food.<br />
+          Great company.
+        </h1>
+
+        <p class="hero-description">
+          Discover a vibrant dining experience built
+          around seasonal produce, inspired flavours
+          and the joy of sharing.
+        </p>
+
+        <div class="hero-actions">
+
+          <a href="#booking" class="hero-button hero-button-primary">
+            Book a Table
+          </a>
+
+          <a href="#menu" class="hero-button hero-button-secondary">
+            Explore Our Menu
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
     <section id="menu" aria-labelledby="menu-heading">
       <h2 id="menu-heading">Our Menu</h2>
 

@@ -1130,3 +1130,55 @@ The revised header establishes a more professional visual identity while preserv
 
 **Next step:**  
 Develop an immersive photographic hero section to communicate the restaurant experience and encourage further engagement.
+
+---
+
+## Entry 3.07.5 – Immersive Photographic Hero Section
+
+**Date:** 3 December 2026
+
+**Recommendations addressed:** R01, R03, R04
+
+**Objective:**  
+Improve the initial user experience through immersive photography, refined typography and purposeful calls to action that communicate the restaurant's dining experience.
+
+**Actions completed:**
+- Introduced a full-width photographic hero section.
+- Implemented responsive image selection using the HTML picture element.
+- Prioritised hero image loading using fetchpriority.
+- Introduced fluid typography using CSS clamp().
+- Implemented responsive photographic cropping using object-fit.
+- Introduced gradient overlays to support text readability.
+- Added prominent reservation and menu navigation actions.
+- Updated the browser page title.
+- Preserved the existing menu, reservation and enquiry components.
+
+**Technical results:**
+
+| Metric | Desktop | Mobile |
+|---|---|---|
+| Hero image transfer size | 260 kB | 75.4 kB |
+| Total page transfer | 375 kB | 190 kB |
+| Network requests | 7 | 7 |
+| Hero image HTTP status | 200 | 200 |
+
+Responsive image selection achieved a 71% reduction in hero image transfer size for the mobile viewport.
+
+**Design rationale:**  
+Baseline participant feedback identified insufficient visual engagement and limited communication of the restaurant experience. The selected hero photograph depicts shared dining and social interaction, supporting the commercial objective of encouraging prospective customers to consider visiting RAFI.
+
+**Development observations:**  
+An initial layout issue occurred because the updated stylesheet had not been saved. Saving the stylesheet resolved the issue without requiring additional CSS changes.
+
+**Limitations:**  
+Network measurements were collected in a local development environment without throttling. Further performance and accessibility evaluation will be conducted following completion of the redesign.
+
+**Evidence:**
+- 3.07.5_Hero_Desktop.png
+- 3.07.5_Hero_Mobile.png
+
+**Outcome:**  
+The prototype now provides a substantially richer initial visual experience while demonstrating efficient responsive image delivery.
+
+**Next step:**  
+Develop the restaurant introduction and experience sections.
