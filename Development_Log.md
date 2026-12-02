@@ -989,3 +989,46 @@ Usability testing documentation has been prepared. Participant recruitment and b
 
 **Next step:**  
 Conduct baseline technical audits covering accessibility, responsiveness, performance and security.
+
+---
+
+---
+
+## Entry 3.04 – Baseline Technical Evaluation
+
+**Date:** 1–2 December 2026
+
+**Objective:**  
+Establish a comprehensive technical baseline for the original Assessment 2 prototype before implementing further design and functional improvements.
+
+**Actions completed:**
+- Established a local development environment using VS Code Live Server.
+- Conducted mobile and desktop Lighthouse audits.
+- Evaluated responsive behaviour at three standardised viewport dimensions.
+- Conducted manual keyboard accessibility testing.
+- Evaluated assistive technology compatibility using Windows Narrator.
+- Conducted cross-browser testing using Chrome, Edge and Firefox.
+- Inspected runtime console messages and network resource requests.
+- Conducted positive, negative and edge-case form validation tests.
+- Evaluated XSS handling through controlled input testing and source code inspection.
+- Verified the external HTTPS reservation destination.
+- Documented findings, limitations and supporting evidence in the Technical Audit Register.
+
+**Key findings:**
+- Lighthouse achieved scores of 100 across all four categories on both mobile and desktop.
+- 90 of 91 recorded manual technical checks passed.
+- One input validation weakness was identified: acceptance of email addresses without a domain suffix.
+- No script execution or enquiry data transmission was observed during the selected local testing scenarios.
+- External console errors and warnings were identified on the SevenRooms reservation platform.
+
+**Evidence:**  
+`Assessment_3_Evidence/03_Technical_Audits/`
+
+**Rationale:**  
+Establishing a technical baseline allows subsequent improvements to be evaluated against measurable results. Combining automated audits, manual testing and source code inspection provides a more comprehensive evaluation than reliance on automated testing alone.
+
+**Outcome:**  
+Baseline technical evaluation has been completed. The original prototype remains unchanged, preserving its suitability for comparative usability testing.
+
+**Next step:**  
+Conduct baseline participant usability testing using the previously established testing methodology and documentation.
