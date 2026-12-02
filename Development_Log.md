@@ -1090,3 +1090,43 @@ An evidence-based development specification has been established to guide protot
 
 **Next step:**  
 Commence visual identity, multimedia and restaurant experience improvements.
+
+---
+
+## Entry 3.07.4 – Brand Identity and Responsive Header
+
+**Date:** 3 December 2026
+
+**Recommendations addressed:** R03, R10
+
+**Objective:**  
+Establish a cohesive visual identity and improve the presentation and accessibility of the primary website navigation.
+
+**Actions completed:**
+- Introduced CSS custom properties for colours, typography and spacing.
+- Implemented authentic RAFI branding.
+- Introduced serif headings and refined body typography.
+- Redesigned the desktop navigation layout.
+- Implemented a responsive mobile header.
+- Introduced a prominent reservation button on desktop and mobile.
+- Preserved existing navigation functionality and keyboard accessibility.
+- Conducted eleven interim regression checks.
+
+**Testing results:**  
+All eleven interim regression checks passed.
+
+**Further refinement opportunities:**
+- Remove the white background from the supplied logo asset.
+- Introduce subtle navigation and accordion transitions.
+- Ensure animations respect reduced-motion preferences.
+- Expand the desktop content layout during subsequent development.
+
+**Evidence:**
+- 3.07.4_Header_Desktop.png
+- 3.07.4_Header_Mobile.png
+
+**Outcome:**  
+The revised header establishes a more professional visual identity while preserving existing functional usability.
+
+**Next step:**  
+Develop an immersive photographic hero section to communicate the restaurant experience and encourage further engagement.

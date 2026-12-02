@@ -15,57 +15,55 @@
 </head>
 
 <body>
-  <!-- Website header -->
-  <header>
-    <h1>RAFI North Sydney</h1>
-  </header>
-
-  <!-- Main navigation -->
-
   <!-- ==========================================
-     RESPONSIVE NAVIGATION - ENTRY 006
+       ASSESSMENT 3 - ENTRY 3.07.4
+       Brand identity and responsive navigation
+       Recommendations: R03, R10
+       ========================================== -->
 
-     PURPOSE:
-     Provide accessible navigation on mobile
-     devices while retaining desktop links.
+  <header class="site-header">
 
-     ACCESSIBILITY:
-     - Button supports keyboard activation.
-     - aria-expanded communicates menu state.
-     - aria-controls identifies the navigation.
-     - Links work without JavaScript.
+    <div class="header-inner">
 
-     UX CONNECTION:
-     Improves mobile navigation and maintains
-     clear pathways to menus and reservations.
-     ========================================== -->
+      <!-- Authentic RAFI brand identity -->
+      <a href="#" class="brand" aria-label="RAFI North Sydney home">
+        <img
+          src="Assets/Images/rafi-logo.webp"
+          alt="RAFI"
+          width="269"
+          height="90"
+        />
+        <span class="brand-location">NORTH SYDNEY</span>
+      </a>
 
-  <!-- Mobile navigation button.
+      <!-- Main navigation -->
+      <nav id="main-navigation" aria-label="Main navigation">
+        <a href="#menu">Our Menu</a>
+        <a href="#booking">Reservations</a>
+        <a href="#contact">Contact</a>
+      </nav>
 
-     Hidden by default using CSS, and shown
-     on small screens only when JavaScript
-     has enabled the collapsible navigation.
--->
+      <!-- Persistent reservation action -->
+      <a href="#booking" class="header-booking-button">
+        Book a Table
+      </a>
 
-  <button type="button" id="mobile-menu-button" class="mobile-menu-button" aria-expanded="false"
-    aria-controls="main-navigation" aria-label="Open navigation menu" hidden>
-    <span aria-hidden="true">☰</span>
-  </button>
+      <!-- Accessible mobile navigation control -->
+      <button
+        type="button"
+        id="mobile-menu-button"
+        class="mobile-menu-button"
+        aria-expanded="false"
+        aria-controls="main-navigation"
+        aria-label="Open navigation menu"
+        hidden
+      >
+        <span aria-hidden="true">☰</span>
+      </button>
 
-  <!-- Main navigation.
+    </div>
 
-     The links retain normal HTML behaviour,
-     so they remain usable without JavaScript.
--->
-
-  <nav id="main-navigation" aria-label="Main navigation">
-    <a href="#menu">Our Menu</a>
-
-    <a href="#booking">Book a Table</a>
-
-    <!-- Direct link to the enquiry form. -->
-    <a href="#contact">Contact</a>
-  </nav>
+  </header>
 
   <!-- Main page content -->
   <main>
@@ -86,6 +84,8 @@
      JavaScript adds collapsing functionality.
      ========================================== -->
 
+    <h1 class="visually-hidden">RAFI North Sydney</h1>
+    
     <section id="menu" aria-labelledby="menu-heading">
       <h2 id="menu-heading">Our Menu</h2>
 
