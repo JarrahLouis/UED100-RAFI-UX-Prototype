@@ -53,8 +53,6 @@ Automated accessibility scores do not establish full WCAG compliance. Manual acc
 
 ---
 
----
-
 ## A01 / A02 – Baseline Desktop Lighthouse Audit
 
 **Date:** 1 December 2026  
@@ -152,8 +150,6 @@ Browser-based viewport emulation does not fully reproduce physical device charac
 
 ---
 
----
-
 ## A02.1 – Baseline Manual Keyboard Accessibility Evaluation
 
 **Date:** 1 December 2026  
@@ -197,8 +193,6 @@ Successful keyboard navigation does not establish full WCAG compliance. Screen-r
 ### Evidence
 
 - A02_Baseline_Keyboard_Focus.png
-
----
 
 ---
 
@@ -249,8 +243,6 @@ Testing was conducted using one screen reader and browser combination by a novic
 ### Assessment 2 Feedback Reference
 
 F06 – Cross-browser and screen-reader testing.
-
----
 
 ---
 
@@ -310,8 +302,6 @@ F06 – Cross-browser and screen-reader testing.
 
 - A08_Baseline_Edge.png
 - A08_Baseline_Firefox.png
-
----
 
 ---
 
@@ -377,8 +367,6 @@ Testing was conducted within a local development environment. The absence of obs
 - A04_Baseline_Console.png
 - A04_Baseline_Network_Page_Load.png
 - A04_Baseline_Network_Form_Submission.png
-
----
 
 ---
 
@@ -453,8 +441,6 @@ F04 – Strengthen connections between technical design decisions and business r
 
 ---
 
----
-
 ## A06 – Baseline Cross-Site Scripting (XSS) Evaluation
 
 **Date:** 2 December 2026  
@@ -511,8 +497,6 @@ A production implementation would require additional security controls, includin
 - Manual XSS test results recorded in this register.
 - Original RAFI_Prototype/script.js source code.
 - Baseline Git commit 15d5789.
-
----
 
 ---
 

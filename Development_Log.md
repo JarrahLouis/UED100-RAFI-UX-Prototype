@@ -900,8 +900,6 @@ Preserve:
 
 ---
 
----
-
 # Assessment 3 – Testing, Validation and Prototype Refinement
 
 ## Entry 3.01 – Project Setup and Version Control
@@ -930,8 +928,6 @@ Review and formally document Assessment 2 feedback and establish a structured im
 
 ---
 
----
-
 ## Entry 3.02 – Assessment 2 Feedback Review and Improvement Planning
 
 **Date:** 1 December 2026
@@ -956,8 +952,6 @@ A preliminary improvement plan has been established. No changes to the original 
 
 **Next step:**  
 Develop a structured usability testing plan, participant consent documentation, test scenarios and questionnaires.
-
----
 
 ---
 
@@ -989,8 +983,6 @@ Usability testing documentation has been prepared. Participant recruitment and b
 
 **Next step:**  
 Conduct baseline technical audits covering accessibility, responsiveness, performance and security.
-
----
 
 ---
 
@@ -1032,3 +1024,40 @@ Baseline technical evaluation has been completed. The original prototype remains
 
 **Next step:**  
 Conduct baseline participant usability testing using the previously established testing methodology and documentation.
+
+---
+
+## Entry 3.05 – Baseline Participant Usability Evaluation
+
+**Objective:**  
+Evaluate the original prototype through structured participant testing and establish quantitative and qualitative evidence to inform subsequent design improvements.
+
+**Actions completed:**
+- Conducted moderated usability testing with ten participants.
+- Evaluated three representative user tasks across thirty task attempts.
+- Recorded task completion rates, completion times, errors and moderator assistance.
+- Collected System Usability Scale responses.
+- Analysed qualitative participant feedback.
+- Identified potential limitations associated with the simplicity of the original prototype.
+- Documented aggregated findings in the Baseline Usability Evaluation.
+
+**Key findings:**
+- Overall task completion rate of 100%.
+- Independent task completion rate of 96.7%.
+- Mean SUS score of 90.5.
+- All participants identified insufficient menu content and limited restaurant appeal.
+- Almost all participants commented on the basic nature of the interface.
+- One participant expressed a preference for telephone-based reservations.
+- A potential ceiling effect was identified in the baseline usability measurements.
+
+**Evidence:**  
+`Assessment_3_Evidence/01_Baseline/Baseline_Usability_Evaluation.md`
+
+**Rationale:**  
+Combining quantitative task performance with qualitative participant feedback provides a more comprehensive understanding of the user experience. The findings demonstrate that functional usability and commercial engagement are distinct considerations in restaurant website design.
+
+**Outcome:**  
+Baseline participant testing has been completed. The results support further development of visual presentation, menu content, restaurant storytelling and alternative reservation pathways while preserving the existing usability strengths.
+
+**Next step:**  
+Consolidate lecturer feedback, technical findings and participant feedback into a prioritised findings and recommendation matrix.

@@ -97,3 +97,51 @@ Identifiable participant information will be stored locally and excluded from th
 The study will use a small convenience sample and cannot be considered representative of all restaurant website users.
 
 Repeated testing with the same participants may introduce familiarity and learning effects. These limitations will be considered when interpreting comparative results.
+
+---
+
+## 10. Supplementary Restaurant Experience Evaluation
+
+### Methodological Extension
+
+Following the initial participant testing, a supplementary questionnaire was introduced to evaluate aspects of the restaurant website experience not adequately captured by task completion metrics or the System Usability Scale.
+
+This extension was informed by recurring participant feedback concerning the basic visual presentation, insufficient menu content and limited ability of the prototype to communicate an appealing dining experience.
+
+### Evaluation Statements
+
+| ID | Statement |
+|---|---|
+| EQ01 | The website is visually appealing. |
+| EQ02 | The menu provides sufficient information to make a dining decision. |
+| EQ03 | The website communicates the atmosphere of the restaurant. |
+| EQ04 | The website appears professional and complete. |
+| EQ05 | The website encourages me to consider dining at RAFI. |
+
+### Response Scale
+
+Each statement is evaluated using a five-point Likert-type response scale:
+
+1. Strongly disagree
+2. Disagree
+3. Neither agree nor disagree
+4. Agree
+5. Strongly agree
+
+### Scoring Method
+
+The five responses are combined and normalised to a scale of 0–100 using the following calculation:
+
+Experience Score = (Sum of responses − 5) × 5
+
+All five statements are positively worded and therefore do not require reverse scoring.
+
+### Comparative Evaluation
+
+The same questionnaire and scoring methodology will be applied during evaluation of the revised prototype.
+
+### Limitations
+
+The supplementary questionnaire is a custom evaluation instrument developed specifically for this project. It has not undergone formal psychometric validation and should not be interpreted as equivalent to the System Usability Scale.
+
+The questionnaire was introduced after the initial testing sessions in response to emerging qualitative findings. This methodological extension will be acknowledged when interpreting the results.
