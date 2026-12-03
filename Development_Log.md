@@ -1393,3 +1393,47 @@ The prototype now provides a substantially more authentic and informative restau
 
 **Next step:**  
 3.09 – Accessibility, Security and Final Refinements.
+
+---
+
+## Entry 3.09 – Accessibility, Security and Final Refinements
+
+**Date:** 3 December 2026
+
+**Objective:**  
+Resolve remaining identified defects and verify accessibility, security and privacy behaviours before concluding prototype development.
+
+**Actions completed:**
+- Corrected the email validation defect identified during baseline testing.
+- Introduced a clearer email validation error message.
+- Removed the visible white logo background through CSS blending.
+- Verified keyboard navigation.
+- Conducted screen-reader compatibility checks.
+- Verified reduced-motion behaviour.
+- Conducted eleven security and privacy regression checks.
+- Confirmed continued functionality of the demonstration enquiry form.
+- Verified the external HTTPS reservation destination.
+
+**Testing results:**  
+All eleven security and privacy regression checks passed. No outstanding accessibility issues were reported.
+
+**Evidence:**
+- 3.09.1_Email_Validation_Correction.png
+- Technical_Audit_Register.md
+
+**Scope management:**  
+Further cosmetic enhancements and additional functionality were deliberately excluded to maintain alignment with the assessment requirements and available development time.
+
+**Outstanding limitations:**
+- Production backend processing is outside the prototype scope.
+- Comprehensive accessibility certification and penetration testing have not been undertaken.
+- Additional image optimisation remains a potential future enhancement, subject to final performance results.
+
+**Outcome:**  
+All planned prototype features and identified development corrections have been implemented.
+
+**Feature freeze:**  
+No additional functionality or cosmetic enhancements will be introduced unless subsequent validation identifies a significant defect requiring correction.
+
+**Next step:**  
+3.10 – Cross-Browser Validation.

@@ -2375,3 +2375,12 @@ footer p {
   outline: 3px solid #2459A6;
   outline-offset: 4px;
 }
+
+/* ==========================================
+   ASSESSMENT 3 - ENTRY 3.09.2
+   LOGO BACKGROUND REFINEMENT
+   ========================================== */
+
+.brand img {
+  mix-blend-mode: multiply;
+}

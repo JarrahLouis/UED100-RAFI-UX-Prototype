@@ -664,3 +664,62 @@ Retain the implemented image sizing and resource prioritisation corrections.
 Defer additional responsive image variants, gallery thumbnail optimisation and CSS consolidation until the final refinement phase, when the complete website content and information architecture have been established.
 
 **Status:** Interim overall performance target achieved. Further LCP optimisation remains an outstanding refinement.
+
+---
+
+## Post-Development Accessibility and Security Verification
+
+**Date:** 3 December 2026
+
+**Development reference:** 3.09
+
+### Accessibility Verification
+
+Manual accessibility testing was conducted following the introduction of new interactive components, persistent navigation and CSS animations.
+
+Testing covered keyboard navigation, Windows Narrator screen-reader compatibility and reduced-motion preferences.
+
+No outstanding accessibility issues were reported during these checks.
+
+### Email Validation Correction
+
+Baseline test FV11 identified that the enquiry form accepted email addresses containing a single-label domain, such as name@name.
+
+Additional format validation was implemented to require a dotted domain while preserving existing browser validation and accessible error handling.
+
+Regression testing confirmed that the previously accepted test address was rejected.
+
+### Security Verification
+
+| Test | Result |
+|---|---|
+| Empty required fields rejected | Pass |
+| Invalid email addresses rejected | Pass |
+| Whitespace-only required fields rejected | Pass |
+| Valid fictional enquiries accepted | Pass |
+| HTML test string not interpreted | Pass |
+| Script test string not executed | Pass |
+| No form data transmitted through Fetch/XHR | Pass |
+| Prototype privacy disclaimer retained | Pass |
+| No unexpected console errors | Pass |
+| Correct external reservation destination | Pass |
+| External reservation destination uses HTTPS | Pass |
+
+**Security verification result:** 11/11 passed.
+
+### Limitations
+
+- Client-side validation does not replace server-side validation.
+- Email format validation does not verify address ownership or existence.
+- Input-handling tests provide limited evidence and do not constitute comprehensive penetration testing.
+- The prototype does not implement backend enquiry processing or customer data storage.
+- Local hosting does not establish production HTTPS security.
+- Manual and automated accessibility testing does not establish full WCAG compliance.
+
+### Outcome
+
+The revised prototype retained its established security and privacy behaviours while introducing additional functionality and improved input validation.
+
+No outstanding security defects were identified within the scope of the conducted tests.
+
+**Status:** Ready for final validation.

@@ -277,15 +277,21 @@ if (contactForm && formStatus) {
     // Use the browser's built-in email
     // validity check, plus a blank check.
 
-    const email = emailField.value.trim();
+// Validate email syntax and require a dotted domain.
 
-    checkField(
-      emailField,
-      "email-error",
-      !email || !emailField.validity.valid
-        ? "Please enter a valid email address."
-        : "",
-    );
+const email = emailField.value.trim();
+
+const emailPattern = /^[^\s@]+@[^\s@.]+(?:\.[^\s@.]+)+$/;
+
+checkField(
+  emailField,
+  "email-error",
+  !email ||
+  !emailField.validity.valid ||
+  !emailPattern.test(email)
+    ? "Please enter a valid email address, such as name@example.com."
+    : "",
+);
 
     // Require a selected enquiry category.
 
