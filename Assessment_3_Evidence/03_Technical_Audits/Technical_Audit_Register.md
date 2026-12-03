@@ -748,3 +748,78 @@ Windows, Microsoft Edge and Mozilla Firefox, using the same browser versions as 
 | Dietary filtering and options checkbox | Pass | Pass |
 | Persistent navigation and section links | Pass | Pass |
 | Responsive
+
+---
+
+## Final Lighthouse Performance Evaluation
+
+**Date:** 3 December 2026
+
+**Development reference:** 3.12
+
+**Testing environment:**  
+Google Chrome on Windows, Lighthouse version 13.5.0, locally hosted prototype using Visual Studio Code Live Server.
+
+### Methodology
+
+Five consecutive mobile and five consecutive desktop Lighthouse audits were conducted against the feature-frozen prototype. All results were retained without selective exclusion.
+
+Median values were used as the primary comparative measurement to reduce the influence of individual performance fluctuations.
+
+### Individual Performance Scores
+
+| Run | Desktop | Mobile |
+|---|---:|---:|
+| 01 | 98 | 80 |
+| 02 | 98 | 85 |
+| 03 | 98 | 56 |
+| 04 | 98 | 85 |
+| 05 | 99 | 67 |
+| Mean | 98.2 | 74.6 |
+| Median | 98 | 80 |
+| Range | 1 | 29 |
+
+Accessibility, Best Practices and SEO achieved scores of 100 in all ten audits.
+
+### Median Performance Metrics
+
+| Metric | Desktop | Mobile |
+|---|---:|---:|
+| First Contentful Paint | 0.33 s | 1.38 s |
+| Largest Contentful Paint | 1.07 s | 1.97 s |
+| Speed Index | 0.33 s | 1.38 s |
+| Total Blocking Time | 0 ms | 197 ms |
+| Cumulative Layout Shift | 0.000 | 0.282 |
+| Resource transfer | 1,138 KiB | 958 KiB |
+
+### Findings
+
+Desktop performance remained consistently high despite the substantial expansion of multimedia content and interactive functionality.
+
+Mobile performance demonstrated greater variability. Environmental benchmark indices ranged from 424.5 to 2,499.5, suggesting that available processing resources influenced individual audit results.
+
+Mobile Cumulative Layout Shift remained an outstanding concern, with four of the five audits recording approximately 0.282. Lighthouse identified the main content container as the affected element, although the underlying cause was not conclusively established.
+
+### Recommendations
+
+- Investigate mobile layout stability during initial page rendering.
+- Introduce additional responsive image sizes where appropriate.
+- Optimise resource compression within a production hosting environment.
+- Conduct performance evaluation on physical mobile devices before commercial deployment.
+
+### Limitations
+
+The audits were conducted within a simulated, locally hosted environment and do not represent real-world production performance.
+
+The original baseline consisted of individual audits, whereas the final evaluation used five repeated audits per device category. This methodological difference limits direct statistical comparison.
+
+Automated accessibility scores do not establish comprehensive accessibility compliance or replace manual evaluation.
+
+### Outcome
+
+The final prototype maintained excellent desktop performance and maximum automated accessibility, best practices and SEO scores.
+
+Mobile performance and layout stability remain opportunities for future refinement. Further optimisation was deferred to maintain assessment scope and prioritise participant validation.
+
+**Evidence:**  
+Ten Lighthouse JSON reports retained within Assessment_3_Evidence/05_Retesting/.

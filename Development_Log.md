@@ -1465,3 +1465,96 @@ The prototype demonstrated consistent presentation and functionality across the 
 
 **Next step:**  
 3.11 – Participant Retesting.
+
+---
+
+## Entry 3.11 – Participant Retesting and Comparative Evaluation
+
+**Objective:**  
+Evaluate whether the revised prototype addressed the usability and experiential shortcomings identified during baseline testing.
+
+**Methodology:**  
+Ten original participants evaluated the feature-complete prototype using three task scenarios, the System Usability Scale and the original five supplementary experience statements.
+
+Sixty task attempts and twenty questionnaire sets were available across the baseline and revised testing rounds.
+
+**Results:**
+
+| Metric | Baseline | Revised |
+|---|---:|---:|
+| Independent completion | 96.67% | 100% |
+| Overall completion | 100% | 100% |
+| Mean task completion time | 17.53 s | 15.20 s |
+| Total errors | 1 | 0 |
+| Mean SUS | 90.50 | 97.75 |
+| Mean experience score | 21.50 | 98.00 |
+
+**Key findings:**
+- All participants improved their SUS and supplementary experience scores.
+- Mean task completion time decreased by 13.3%.
+- Reservation task completion time decreased by 56.6%.
+- The supplementary experience score increased by 76.5 points.
+- All participants strongly agreed that the revised website encouraged them to consider dining at RAFI.
+- No participant required assistance during revised task testing.
+
+**Qualitative retesting findings:**
+
+All ten participants remarked on the substantial improvement in the prototype's visual presentation. Participants reported that the revised interface was easier to navigate despite containing considerably more content.
+
+One participant commented that the revised prototype more closely resembled a modern website, while another initially believed they were viewing the restaurant's actual website.
+
+Participant P09 acknowledged that the revised interface was significantly more visually appealing, describing it as “prettier”, but maintained a preference to “pick up the phone to speak to a real human” when arranging a reservation.
+
+This feedback reinforced the importance of accommodating different user preferences rather than assuming that improved digital usability will necessarily change established customer behaviours. The introduction of a clickable telephone number provided an alternative contact pathway consistent with this participant's stated needs.
+
+The qualitative findings supported the improvements recorded through the System Usability Scale, supplementary experience questionnaire and task completion measurements.
+
+**Limitations:**  
+The small participant sample, potential familiarity effects, revised menu task wording and ceiling effects associated with high questionnaire scores limit generalisability. The supplementary experience questionnaire measures subjective perceptions and stated intentions rather than actual commercial conversion.
+
+**Outcome:**  
+The revised prototype demonstrated improved functional usability and substantially improved experiential outcomes. No further feature development was considered necessary based on the recorded quantitative results.
+
+**Evidence:**  
+04_Usability_Results.xlsx and associated participant testing records retained within the private participant testing evidence directory.
+
+---
+
+## Entry 3.12 – Final Technical Evaluation
+
+**Date:** 3 December 2026
+
+**Objective:**  
+Evaluate the technical performance of the feature-frozen prototype and identify remaining limitations.
+
+**Actions completed:**
+- Conducted five consecutive desktop Lighthouse audits.
+- Conducted five consecutive mobile Lighthouse audits.
+- Retained all ten audit reports without selective exclusion.
+- Calculated median performance scores and supporting metrics.
+- Compared results with baseline and interim evaluations.
+- Investigated mobile performance variability and layout instability.
+- Updated the Technical Audit Register.
+
+**Results:**
+
+| Category | Baseline | Final Desktop | Final Mobile |
+|---|---:|---:|---:|
+| Performance | 100 | 98 | 80 |
+| Accessibility | 100 | 100 | 100 |
+| Best Practices | 100 | 100 | 100 |
+| SEO | 100 | 100 | 100 |
+
+**Key findings:**  
+Desktop performance remained consistently high. Mobile performance demonstrated greater variability and an outstanding layout stability issue. Environmental benchmark measurements suggested that available computing resources contributed to variability between individual audits.
+
+Despite the reduction in automated performance scores, participant retesting demonstrated improved task efficiency, perceived usability and substantially improved experiential outcomes.
+
+**Design decision:**  
+Further performance optimisation was deferred in accordance with the feature freeze. Remaining mobile performance limitations were documented as recommendations for future development.
+
+**Outcome:**  
+The prototype demonstrated improved user experience while maintaining strong technical performance overall. All planned technical evaluation activities were completed.
+
+**Next step:**  
+3.13 – Written Report and Evidence Appendix.
