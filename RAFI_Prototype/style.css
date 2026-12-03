@@ -1941,3 +1941,21 @@ body.gallery-open {
     transform: none;
   }
 }
+
+/* ==========================================
+   ASSESSMENT 3 - ENTRY 3.07.8
+   INTERIM PERFORMANCE OPTIMISATION
+   ========================================== */
+
+/* Reserve the original menu photograph's
+   display space to reduce layout instability. */
+
+.menu-feature-image img {
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  aspect-ratio: 500 / 333;
+  object-fit: contain;
+  margin-inline: auto;
+}

@@ -1298,3 +1298,56 @@ The prototype now incorporates a responsive, interactive photographic gallery th
 
 **Next step:**  
 Conduct interim technical audits of the completed visual and multimedia improvements.
+
+---
+
+## Entry 3.07.8–3.07.9 – Interim Technical Evaluation and Performance Optimisation
+
+**Date:** 3 December 2026
+
+**Objective:**  
+Evaluate the technical impact of the visual and multimedia redesign and address identified performance regressions without compromising experiential quality.
+
+**Actions completed:**
+- Conducted interim mobile and desktop Lighthouse audits.
+- Identified a mobile performance regression from the original baseline.
+- Investigated detailed Lighthouse JSON diagnostics.
+- Identified layout instability and inefficient image loading priorities.
+- Corrected the original menu photograph's loading configuration and CSS aspect ratio.
+- Conducted further performance audits.
+- Identified substantial variability between individual Lighthouse measurements.
+- Refined the evaluation methodology to incorporate five consecutive audits and median-based reporting.
+- Analysed five exported mobile Lighthouse JSON reports.
+
+**Results:**
+
+| Evaluation milestone | Mobile performance | Desktop performance |
+|---|---:|---:|
+| Assessment 2 baseline | 100 | 100 |
+| Initial visual redesign | 72 | 98 |
+| Initial optimisation | 87 | 98 |
+| Repeated optimised evaluation | 96 (median) | Not repeated |
+
+All five formal repeated mobile audits achieved performance scores of at least 96, with accessibility, best practices and SEO consistently achieving 100.
+
+Cumulative Layout Shift was zero across all five formal audits.
+
+**Critical reflection:**  
+Initial evaluation relied excessively on individual Lighthouse measurements. Subsequent testing demonstrated that substantial variation could occur without intervening source code changes. This prompted a refinement of the technical evaluation methodology to improve measurement reliability and reduce the influence of individual anomalous results.
+
+The redesign also demonstrated the importance of balancing technical efficiency with experiential quality rather than pursuing perfect automated performance scores at the expense of meaningful content.
+
+**Outstanding refinements:**
+- Further Largest Contentful Paint optimisation.
+- Responsive Arbour image variants.
+- Responsive gallery thumbnail delivery.
+- Transparent logo asset.
+- Navigation and accordion transitions.
+- CSS consolidation.
+- Final performance consistency evaluation.
+
+**Outcome:**  
+The visual and multimedia redesign has achieved its interim overall performance target while retaining the richer photographic and interactive experience.
+
+**Next step:**  
+3.08 – Menu and Navigation Improvements.

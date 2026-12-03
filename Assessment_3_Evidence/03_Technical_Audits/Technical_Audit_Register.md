@@ -551,3 +551,116 @@ The absence of browser certificate warnings does not constitute a comprehensive 
 ### Evidence
 
 - A07_Baseline_HTTPS_Reservation.png
+
+---
+
+## Lighthouse Performance Measurement Reliability
+
+**Date:** 3 December 2026
+
+### Observation
+
+Repeated mobile Lighthouse audits following the first performance optimisation produced substantial variations in performance scores despite no intervening source code modifications.
+
+Observed scores ranged from 63 to above 95, with several results in the low 70s and the majority exceeding 95.
+
+This variability raised concerns regarding the reliability of individual Lighthouse measurements as the sole basis for comparative performance evaluation.
+
+### Methodological Refinement
+
+Following consultation of Google's Lighthouse variability documentation, the performance evaluation methodology was revised to incorporate repeated measurements.
+
+Subsequent formal performance evaluations will consist of five consecutive Lighthouse audits per device configuration, conducted under consistent testing conditions.
+
+The following statistics will be recorded:
+
+- Individual performance scores.
+- Median performance score.
+- Mean performance score.
+- Minimum and maximum scores.
+- Performance score range.
+- Individual performance metrics.
+
+The median performance score will serve as the primary comparative measure, with the remaining statistics providing context regarding performance consistency.
+
+### Evaluation Criteria
+
+The existing performance target of at least 90 will be applied to the median result rather than an individual audit.
+
+All valid audit results will be retained to avoid selective reporting.
+
+### Limitations
+
+Lighthouse provides simulated laboratory measurements rather than actual customer performance data. Variability may arise from hardware resource availability, browser scheduling, simulated throttling and rendering behaviour.
+
+Earlier single-run measurements will be retained as historical development evidence but interpreted cautiously.
+
+### Reference
+
+Google Chrome. (n.d.). *Score variability*. Lighthouse. GitHub. https://github.com/GoogleChrome/lighthouse/blob/main/docs/variability.md
+
+---
+
+## Interim Performance Optimisation – Repeated Evaluation
+
+**Date:** 3 December 2026
+
+**Development reference:** 3.07.8
+
+**Testing environment:** Chrome, Lighthouse 13.5.0, mobile emulation, simulated throttling, locally hosted prototype.
+
+### Optimisation Implemented
+
+The original menu photograph was identified as a potential contributor to layout instability and inefficient resource prioritisation.
+
+Its loading configuration was changed from eager loading with high fetch priority to lazy loading with low fetch priority. CSS was also introduced to explicitly preserve its displayed aspect ratio.
+
+### Repeated Mobile Lighthouse Results
+
+| Metric | Run 1 | Run 2 | Run 3 | Run 4 | Run 5 | Median |
+|---|---:|---:|---:|---:|---:|---:|
+| Performance | 96 | 96 | 96 | 96 | 98 | 96 |
+| Accessibility | 100 | 100 | 100 | 100 | 100 | 100 |
+| Best Practices | 100 | 100 | 100 | 100 | 100 | 100 |
+| SEO | 100 | 100 | 100 | 100 | 100 | 100 |
+| FCP (s) | 1.24 | 1.24 | 1.05 | 1.22 | 1.06 | 1.22 |
+| LCP (s) | 2.71 | 2.71 | 2.70 | 2.71 | 2.41 | 2.71 |
+| Speed Index (s) | 1.24 | 1.24 | 1.05 | 1.22 | 1.06 | 1.22 |
+| TBT (ms) | 78 | 74 | 0 | 57 | 0 | 57 |
+| CLS | 0 | 0 | 0 | 0 | 0 | 0 |
+
+### Statistical Summary
+
+- Number of formal test runs: 5
+- Median performance score: 96
+- Mean performance score: 96.4
+- Minimum performance score: 96
+- Maximum performance score: 98
+- Performance score range: 2 points
+- Runs meeting performance target: 5/5
+- Resource transfer size: 1,001,144 bytes in every run
+- Lighthouse audit warnings: None
+
+A supplementary sixth audit reportedly achieved a performance score of 98. This result was excluded from the predefined five-run statistical analysis to maintain methodological consistency.
+
+### Findings
+
+All five formal audits recorded zero cumulative layout shift and passed the unsized-images audit.
+
+The median mobile performance score exceeded the established target of 90, while accessibility, best practices and SEO maintained scores of 100.
+
+Largest Contentful Paint remained marginally above the established target of 2.5 seconds, indicating potential for further optimisation.
+
+### Limitations
+
+Earlier exploratory audits produced substantially greater performance variability. Consequently, the latest results demonstrate consistency within the formal testing session but do not establish that intermittent performance degradation has been permanently eliminated.
+
+Earlier single-run measurements are retained as historical development evidence rather than statistically equivalent comparisons.
+
+### Decision
+
+Retain the implemented image sizing and resource prioritisation corrections.
+
+Defer additional responsive image variants, gallery thumbnail optimisation and CSS consolidation until the final refinement phase, when the complete website content and information architecture have been established.
+
+**Status:** Interim overall performance target achieved. Further LCP optimisation remains an outstanding refinement.
