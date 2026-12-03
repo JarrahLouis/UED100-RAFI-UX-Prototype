@@ -40,6 +40,7 @@
       <nav id="main-navigation" aria-label="Main navigation">
         <a href="#about">About</a>
         <a href="#menu">Our Menu</a>
+        <a href="#gallery">Gallery</a>
         <a href="#booking">Reservations</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -213,6 +214,151 @@
       </div>
 
     </section>
+
+
+    <!-- ==========================================
+         ASSESSMENT 3 - ENTRY 3.07.7
+         Responsive photographic gallery
+         Recommendations: R01, R03, R04, R10
+         ========================================== -->
+
+    <section
+      id="gallery"
+      class="experience-gallery"
+      aria-labelledby="gallery-heading"
+    >
+
+      <div class="gallery-inner">
+
+        <div class="gallery-heading">
+
+          <p class="section-eyebrow">A taste of RAFI</p>
+
+          <h2 id="gallery-heading">
+            Feast with <em>your eyes.</em>
+          </h2>
+
+          <p>
+            From the first bite to the last sip,
+            discover the moments that make RAFI.
+          </p>
+
+        </div>
+
+        <div class="gallery-grid">
+
+          <a
+            class="gallery-item gallery-feature"
+            href="Assets/Images/rafi-banquet.webp"
+            aria-label="Enlarge shared dining photograph"
+          >
+            <img
+              src="Assets/Images/rafi-banquet.webp"
+              alt="A selection of dishes arranged for shared dining"
+              width="1200"
+              height="900"
+              loading="lazy"
+              decoding="async"
+            />
+            <span class="gallery-expand" aria-hidden="true">+</span>
+          </a>
+
+          <a
+            class="gallery-item"
+            href="Assets/Images/rafi-cocktail.webp"
+            aria-label="Enlarge cocktail photograph"
+          >
+            <img
+              src="Assets/Images/rafi-cocktail.webp"
+              alt="A cocktail served at RAFI"
+              width="800"
+              height="600"
+              loading="lazy"
+              decoding="async"
+            />
+            <span class="gallery-expand" aria-hidden="true">+</span>
+          </a>
+
+          <a
+            class="gallery-item"
+            href="Assets/Images/rafi-wagyu.webp"
+            aria-label="Enlarge Wagyu photograph"
+          >
+            <img
+              src="Assets/Images/rafi-wagyu.webp"
+              alt="A plated Wagyu dish at RAFI"
+              width="800"
+              height="600"
+              loading="lazy"
+              decoding="async"
+            />
+            <span class="gallery-expand" aria-hidden="true">+</span>
+          </a>
+
+          <a
+            class="gallery-item gallery-dessert"
+            href="Assets/Images/rafi-dessert.webp"
+            aria-label="Enlarge dessert photograph"
+          >
+            <img
+              src="Assets/Images/rafi-dessert.webp"
+              alt="A beautifully presented dessert"
+              width="800"
+              height="1179"
+              loading="lazy"
+              decoding="async"
+            />
+            <span class="gallery-expand" aria-hidden="true">+</span>
+          </a>
+
+          <a
+            class="gallery-item gallery-wide"
+            href="Assets/Images/rafi-private-dining.webp"
+            aria-label="Enlarge private dining photograph"
+          >
+            <img
+              src="Assets/Images/rafi-private-dining.webp"
+              alt="The private dining space at RAFI North Sydney"
+              width="1200"
+              height="800"
+              loading="lazy"
+              decoding="async"
+            />
+            <span class="gallery-expand" aria-hidden="true">+</span>
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- Accessible photograph enlargement dialog -->
+
+    <dialog
+      id="gallery-dialog"
+      class="gallery-dialog"
+      aria-labelledby="gallery-caption"
+    >
+
+      <button
+        type="button"
+        id="gallery-close"
+        class="gallery-close"
+        aria-label="Close enlarged photograph"
+        autofocus
+      >
+        &times;
+      </button>
+
+      <figure>
+        <img id="gallery-dialog-image" alt="" />
+        <figcaption id="gallery-caption">
+          RAFI photography
+        </figcaption>
+      </figure>
+
+    </dialog>
 
     <section id="menu" aria-labelledby="menu-heading">
       <h2 id="menu-heading">Our Menu</h2>

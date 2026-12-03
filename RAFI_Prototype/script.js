@@ -380,3 +380,138 @@ if (contactForm && formStatus) {
     submitButton.disabled = false;
   }
 }
+
+/* ==========================================
+   ASSESSMENT 3 - ENTRY 3.07.7
+   ACCESSIBLE PHOTOGRAPHIC GALLERY
+
+   Recommendations: R01, R03, R04, R10
+   ========================================== */
+
+document.addEventListener("DOMContentLoaded", () => {
+
+  const galleryItems = document.querySelectorAll(
+    ".gallery-item"
+  );
+
+  const galleryDialog = document.getElementById(
+    "gallery-dialog"
+  );
+
+  const galleryImage = document.getElementById(
+    "gallery-dialog-image"
+  );
+
+  const galleryCaption = document.getElementById(
+    "gallery-caption"
+  );
+
+  const galleryClose = document.getElementById(
+    "gallery-close"
+  );
+
+  let previousFocus = null;
+
+  // Preserve standard image links if the
+  // dialog element is not supported.
+
+  if (
+    !galleryDialog ||
+    !galleryImage ||
+    !galleryCaption ||
+    !galleryClose ||
+    typeof galleryDialog.showModal !== "function"
+  ) {
+    return;
+  }
+
+  // Open the selected photograph.
+
+  galleryItems.forEach((item) => {
+
+    item.addEventListener("click", (event) => {
+
+      // Preserve standard browser link behaviour.
+
+      if (
+        event.ctrlKey ||
+        event.metaKey ||
+        event.shiftKey ||
+        event.altKey
+      ) {
+        return;
+      }
+
+      const thumbnail = item.querySelector("img");
+
+      if (!thumbnail || galleryDialog.open) {
+        return;
+      }
+
+      event.preventDefault();
+
+      previousFocus = item;
+
+      // Use safe DOM properties rather than innerHTML.
+
+      galleryImage.src = item.href;
+      galleryImage.alt = thumbnail.alt;
+      galleryCaption.textContent = thumbnail.alt;
+
+      galleryDialog.showModal();
+
+      document.body.classList.add("gallery-open");
+
+      galleryClose.focus();
+
+    });
+
+  });
+
+  // Close using the visible close button.
+
+  galleryClose.addEventListener("click", () => {
+    galleryDialog.close();
+  });
+
+  // Close when clicking the backdrop.
+
+  galleryDialog.addEventListener("click", (event) => {
+
+    if (event.target !== galleryDialog) {
+      return;
+    }
+
+    const bounds = galleryDialog.getBoundingClientRect();
+
+    const outsideDialog =
+      event.clientX < bounds.left ||
+      event.clientX > bounds.right ||
+      event.clientY < bounds.top ||
+      event.clientY > bounds.bottom;
+
+    if (outsideDialog) {
+      galleryDialog.close();
+    }
+
+  });
+
+  // Restore page scrolling and keyboard focus
+  // regardless of how the dialog was closed.
+
+  galleryDialog.addEventListener("close", () => {
+
+    document.body.classList.remove("gallery-open");
+
+    if (previousFocus) {
+      previousFocus.focus();
+    }
+
+    galleryImage.removeAttribute("src");
+    galleryImage.alt = "";
+
+    previousFocus = null;
+
+  });
+
+});

@@ -1232,3 +1232,69 @@ The prototype now incorporates a responsive editorial introduction that communic
 
 **Next step:**  
 Develop a responsive photographic gallery showcasing the restaurant's food, beverages and dining environments.
+
+---
+
+## Entry 3.07.7 – Responsive Interactive Photography Gallery
+
+**Date:** 3 December 2026
+
+**Recommendations addressed:** R01, R03, R04, R10
+
+**Objective:**  
+Communicate the diversity and atmosphere of the restaurant through an engaging, responsive and accessible photographic gallery.
+
+**Actions completed:**
+- Introduced a dedicated photography gallery section.
+- Developed an asymmetrical desktop composition using CSS Grid.
+- Implemented a responsive two-column mobile layout.
+- Incorporated five optimised, locally hosted RAFI photographs.
+- Introduced a contrasting deep olive background.
+- Implemented photographic enlargement using the native HTML dialog element.
+- Added keyboard interaction and focus restoration.
+- Implemented multiple dialog dismissal methods.
+- Introduced subtle hover transitions and reduced-motion support.
+- Preserved progressive enhancement through standard image links.
+- Used safe DOM properties for dynamic image and caption updates.
+- Added a Gallery navigation destination.
+
+**Testing results:**  
+All seventeen interim regression checks passed, including visual presentation, gallery interaction, keyboard accessibility, reduced-motion behaviour and preservation of existing functionality.
+
+**Technical results:**
+
+| Metric | Desktop | Mobile |
+|---|---|---|
+| Total transferred | 1,185 kB | 1,001 kB |
+| Network requests | 13 | 13 |
+| Successful image requests | 9/9 | 9/9 |
+| Gallery image transfer | 612.9 kB | 612.9 kB |
+
+Opening the photographic enlargement dialog produced no additional recorded network requests or transferred data in the captured desktop comparison.
+
+**Design rationale:**  
+Baseline participant feedback identified limited visual engagement, insufficient representation of the restaurant atmosphere and a lack of meaningful content beyond the predefined usability tasks.
+
+The gallery addresses these findings through authentic photography, editorial composition and user-controlled interaction. The implementation provides additional opportunities for exploration while preserving accessible navigation and user control.
+
+**Security considerations:**  
+Dynamic captions are populated using textContent rather than HTML interpretation. Enlarged photographs use existing locally hosted image assets.
+
+**Limitations:**  
+Network measurements were collected in a local development environment and represent cumulative transfers recorded during gallery inspection. Production performance and initial loading behaviour require further evaluation.
+
+**Further refinement opportunities:**
+- Evaluate responsive image variants for larger gallery photographs.
+- Assess overall page length and navigation efficiency.
+- Consider additional gallery refinements following participant retesting.
+
+**Evidence:**
+- 3.07.7_Gallery_Desktop.png
+- 3.07.7_Gallery_Mobile.png
+- 3.07.7_Gallery_Dialog.png
+
+**Outcome:**  
+The prototype now incorporates a responsive, interactive photographic gallery that substantially enriches the restaurant experience while maintaining the functionality demonstrated in interim regression testing.
+
+**Next step:**  
+Conduct interim technical audits of the completed visual and multimedia improvements.
