@@ -1959,3 +1959,419 @@ body.gallery-open {
   object-fit: contain;
   margin-inline: auto;
 }
+
+/* ASSESSMENT 3 – 3.08.1: Authentic menu presentation */
+main > section#menu {
+  width: calc(100% - 32px);
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: clamp(32px, 6vw, 80px) clamp(8px, 3vw, 40px);
+  background: var(--brand-ivory);
+  border-radius: 0;
+  box-shadow: none;
+}
+.menu-heading-block { text-align: center; margin-bottom: 32px; }
+#menu-heading {
+  font-size: clamp(36px, 4vw, 60px);
+  line-height: 1.1;
+  color: var(--brand-charcoal);
+  margin: 0 0 20px;
+}
+#menu-heading em { color: var(--brand-olive); }
+#menu .menu-group-title {
+  font-family: var(--font-heading);
+  font-size: 32px;
+  color: var(--brand-olive);
+  margin: 32px 0 20px;
+}
+#menu .category-toggle {
+  background: var(--brand-olive);
+  color: var(--brand-ivory);
+  border-radius: 0;
+  font-family: var(--font-heading);
+  font-weight: 400;
+  transition: background-color .2s ease;
+}
+#menu .category-toggle:hover { background: var(--brand-burnt-orange); }
+#menu .menu-item { border-color: var(--brand-sand); }
+#menu .menu-item h4, #menu .menu-item h5 {
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--brand-charcoal);
+  margin: 0;
+  min-width: 0;
+}
+#menu .menu-price { color: var(--brand-charcoal); text-align: right; white-space: normal; flex-shrink: 0; max-width: 40%; }
+#menu .dietary-label { margin: 8px 4px 0 0; }
+#menu .seafood-origin { font-size: 13px; color: var(--brand-olive); margin: 8px 0 0; }
+#menu .menu-notice { font-size: 14px; line-height: 1.65; color: var(--brand-charcoal); }
+#menu .wine-category-title { font-size: 22px; font-weight: 400; color: var(--brand-olive); margin: 24px 0 8px; }
+@media (prefers-reduced-motion: reduce) {
+  #menu .category-toggle { transition: none; }
+}
+
+
+/* ==========================================
+   ASSESSMENT 3 - ENTRY 3.08.2
+   DIETARY FILTERING AND INTERACTION
+   ========================================== */
+
+.dietary-filter {
+  margin: 24px 0;
+  padding: 24px;
+
+  background-color: var(--brand-sand);
+  color: var(--brand-charcoal);
+}
+
+.dietary-filter > label:first-child {
+  display: block;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.dietary-filter select {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  padding: 12px;
+  margin-bottom: 16px;
+
+  font: inherit;
+  color: var(--brand-charcoal);
+  background-color: var(--brand-ivory);
+  border: 1px solid var(--brand-olive);
+  border-radius: 0;
+}
+
+.dietary-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  min-height: 44px;
+  cursor: pointer;
+}
+
+.dietary-option input {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  accent-color: var(--brand-olive);
+}
+
+#dietary-results {
+  margin: 12px 0 0;
+  font-size: 13px;
+  color: var(--brand-olive);
+}
+
+#menu [hidden] {
+  display: none !important;
+}
+
+.dietary-filter select:focus-visible,
+.dietary-filter input:focus-visible {
+  outline: 3px solid #2459A6;
+  outline-offset: 3px;
+}
+
+/* Subtle accordion opening animation */
+
+#menu .menu-content.is-open {
+  animation: menu-reveal 0.25s ease-out;
+}
+
+@keyframes menu-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 767px) {
+  .dietary-filter {
+    padding: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #menu .menu-content.is-open {
+    animation: none;
+  }
+}
+/* ==========================================
+   ASSESSMENT 3 - ENTRY 3.08.3
+   PERSISTENT NAVIGATION
+   ========================================== */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* Prevent navigation destinations from being
+   obscured by the persistent header. */
+
+html {
+  scroll-padding-top: 120px;
+  scroll-behavior: smooth;
+}
+
+@media (max-width: 767px) {
+  html {
+    scroll-padding-top: 96px;
+  }
+
+  .site-header #main-navigation.nav-open {
+    animation: navigation-reveal 0.2s ease-out;
+  }
+}
+
+@keyframes navigation-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .site-header #main-navigation.nav-open {
+    animation: none;
+  }
+}
+
+/* ==========================================
+   ASSESSMENT 3 - ENTRY 3.08.3
+   RESERVATIONS AND CONTACT
+   ========================================== */
+
+/* Reservations */
+
+main > section#booking {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: clamp(56px, 8vw, 112px) 24px;
+
+  background-color: var(--brand-olive);
+  color: var(--brand-ivory);
+
+  border-radius: 0;
+  box-shadow: none;
+  text-align: center;
+}
+
+.reservation-inner {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+#booking .section-eyebrow {
+  color: var(--brand-sand);
+}
+
+#booking h2,
+#contact h2 {
+  margin: 0 0 24px;
+  font-family: var(--font-heading);
+  font-size: clamp(36px, 4.5vw, 64px);
+  font-weight: 400;
+  line-height: 1.15;
+}
+
+#booking h2 {
+  color: var(--brand-ivory);
+}
+
+#booking h2 em {
+  color: var(--brand-sand);
+}
+
+#booking p:not(.section-eyebrow):not(.booking-notice) {
+  font-size: 18px;
+  line-height: 1.7;
+  color: var(--brand-ivory);
+}
+
+#booking .booking-button {
+  display: inline-block;
+  min-height: 48px;
+  margin: 24px 0;
+  padding: 16px 36px;
+
+  background-color: var(--brand-burnt-orange);
+  color: #FFFFFF;
+
+  border: 0;
+  border-radius: 0;
+
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+#booking .booking-button:hover {
+  background-color: var(--brand-ivory);
+  color: var(--brand-charcoal);
+}
+
+#booking .booking-notice {
+  max-width: 480px;
+  margin: 12px auto 0;
+
+  color: var(--brand-sand);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* Contact and enquiry form */
+
+main > section#contact {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: clamp(48px, 7vw, 96px) 24px;
+
+  background-color: var(--brand-ivory);
+  color: var(--brand-charcoal);
+
+  border-radius: 0;
+  box-shadow: none;
+}
+
+#contact > * {
+  max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#contact h2 {
+  color: var(--brand-charcoal);
+}
+
+#contact h2 em {
+  color: var(--brand-olive);
+}
+
+#contact .form-disclaimer {
+  padding: 16px;
+  background-color: var(--brand-sand);
+  color: var(--brand-charcoal);
+  border-radius: 0;
+}
+
+#contact .form-group input,
+#contact .form-group select,
+#contact .form-group textarea {
+  background-color: #FFFFFF;
+  color: var(--brand-charcoal);
+  border: 1px solid var(--brand-olive);
+  border-radius: 0;
+}
+
+#contact .submit-button {
+  min-height: 48px;
+  padding: 16px 28px;
+
+  background-color: var(--brand-burnt-orange);
+  color: #FFFFFF;
+
+  border-radius: 0;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+#contact .submit-button:hover:not(:disabled) {
+  background-color: var(--brand-olive);
+}
+
+/* Accessible focus indicators */
+
+#booking a:focus-visible {
+  outline: 3px solid #FFFFFF;
+  outline-offset: 5px;
+}
+
+#contact .submit-button:focus-visible {
+  outline: 3px solid #2459A6;
+  outline-offset: 5px;
+}
+
+/* Footer */
+
+footer {
+  padding: 32px 24px;
+  background-color: var(--brand-charcoal);
+  color: var(--brand-ivory);
+}
+
+footer p {
+  color: var(--brand-ivory);
+}
+
+/* Mobile refinements */
+
+@media (max-width: 767px) {
+  #booking .booking-button,
+  #contact .submit-button {
+    width: 100%;
+  }
+}
+/* Contact heading alignment correction */
+
+#contact h2 {
+  max-width: 720px;
+  margin: 0 auto 24px;
+}
+
+/* Telephone contact option */
+
+.telephone-contact {
+  padding: 20px 0;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--brand-sand);
+}
+
+.telephone-contact p {
+  margin: 0 0 8px;
+  font-size: 15px;
+}
+
+.telephone-contact a {
+  display: inline-block;
+  padding: 8px 0;
+  color: var(--brand-burnt-orange);
+  font-family: var(--font-heading);
+  font-size: 26px;
+  text-decoration: none;
+}
+
+.telephone-contact a:hover {
+  text-decoration: underline;
+}
+
+.telephone-contact a:focus-visible {
+  outline: 3px solid #2459A6;
+  outline-offset: 4px;
+}

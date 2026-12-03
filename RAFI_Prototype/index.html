@@ -39,8 +39,8 @@
       <!-- Main navigation -->
       <nav id="main-navigation" aria-label="Main navigation">
         <a href="#about">About</a>
-        <a href="#menu">Our Menu</a>
         <a href="#gallery">Gallery</a>
+        <a href="#menu">Our Menu</a>
         <a href="#booking">Reservations</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -360,149 +360,443 @@
 
     </dialog>
 
+        <!-- ASSESSMENT 3 – 3.08.1: Expanded authentic menu -->
     <section id="menu" aria-labelledby="menu-heading">
-      <h2 id="menu-heading">Our Menu</h2>
+      <div class="menu-heading-block">
+        <p class="section-eyebrow">Seasonal produce · Inspired flavours</p>
+        <h2 id="menu-heading">From our kitchen <em>to your table.</em></h2>
+        <p>Explore our food, cocktails and wines by the glass.</p>
+      </div>
+      <p class="menu-notice">We cater for most dietary requirements. Whilst all reasonable efforts are taken to accommodate dietary needs, we cannot guarantee that our food will be allergen free. Prices and items are subject to seasonal changes.</p>
+      
+<!-- ASSESSMENT 3 - 3.08.2: Dietary filtering -->
 
-      <p class="menu-intro">
-        Explore our seasonal dishes and discover something delicious.
-      </p>
+<div id="dietary-filter" class="dietary-filter" hidden>
 
+  <label for="dietary-select">
+    Filter food by dietary requirement
+  </label>
 
-      <!-- ==========================================
-     MULTIMEDIA INTEGRATION - ENTRY 012
+  <select id="dietary-select">
+    <option value="all">All dishes</option>
+    <option value="v">Vegetarian</option>
+    <option value="vg">Vegan</option>
+    <option value="gf">Gluten free</option>
+    <option value="df">Dairy free</option>
+  </select>
 
-     PURPOSE:
-     Introduce authentic restaurant imagery
-     without adding unnecessary page complexity.
+  <label class="dietary-option">
+    <input type="checkbox" id="include-options" checked />
+    Include dishes with suitable options available
+  </label>
 
-     ACCESSIBILITY:
-     The image includes descriptive alternative
-     text for visitors using screen readers.
+  <p id="dietary-results" role="status" aria-live="polite"></p>
 
-     PERFORMANCE:
-     Width and height reserve space to reduce
-     layout movement while the image loads.
+</div>
 
-     The photograph appears within the initial
-     mobile viewport, so eager loading and high
-     fetch priority are used to improve LCP.
-
-     This approach was evaluated using Lighthouse.
-     ========================================== -->
-
-      <figure class="menu-feature-image">
-
-        <img src="Assets/RAFI-Seafood-Platter-500x333.jpg"
-          alt="Seafood platter with oysters, prepared seafood, lemon and accompaniments on a restaurant table"
-          width="500" height="333" loading="lazy" fetchpriority="low" decoding="async" />
-
-
-        <figcaption>
-          A glimpse of the dining experience at RAFI.
-          Menu items shown in this prototype are illustrative.
-        </figcaption>
-      </figure>
-
-
-      <!-- CATEGORY 1: SMALL PLATES -->
-      <section class="menu-category" aria-labelledby="small-plates-heading">
-        <h3 id="small-plates-heading">
-          <!-- The button controls the category
-                 content directly beneath it. -->
-
-          <button type="button" class="category-toggle" aria-expanded="true" aria-controls="small-plates-content">
-            <span>Small Plates</span>
-
-            <span class="toggle-icon" aria-hidden="true"></span>
-          </button>
-        </h3>
-
-        <!-- JavaScript will show/hide this
-             container when the button is used. -->
-
-        <div id="small-plates-content" class="menu-content">
-          <article class="menu-item">
-            <div class="menu-item-header">
-              <h4>Seasonal Vegetable Plate</h4>
-              <span class="menu-price">$18</span>
-            </div>
-
-            <p>
-              Fresh seasonal vegetables with herbs and house-made dressing.
-            </p>
-
-            <span class="dietary-label"> Vegetarian </span>
+      <div class="menu-group" id="food-menu">
+        <p class="menu-group-title">Food</p>
+      <section class="menu-category" aria-labelledby="food-1-heading">
+        <h3 id="food-1-heading"><button type="button" class="category-toggle" aria-expanded="true" aria-controls="food-1-content"><span>Bread &amp; Dips</span><span class="toggle-icon" aria-hidden="true"></span></button></h3>
+        <div id="food-1-content" class="menu-content">
+          <article class="menu-item" data-diet="vg">
+            <div class="menu-item-header"><h4>Our sourdough wholemeal pita</h4><span class="menu-price">$10</span></div>
+            <span class="dietary-label">Vegan</span>
           </article>
-
-          <article class="menu-item">
-            <div class="menu-item-header">
-              <h4>House-Made Flatbread</h4>
-              <span class="menu-price">$14</span>
-            </div>
-
-            <p>Warm flatbread served with a selection of house-made dips.</p>
-
-            <span class="dietary-label"> Vegetarian </span>
+          <article class="menu-item" data-diet="gf vg">
+            <div class="menu-item-header"><h4>Nonie’s gluten free pita</h4><span class="menu-price">$12</span></div>
+            <span class="dietary-label">Gluten free</span>
+            <span class="dietary-label">Vegan</span>
+          </article>
+          <article class="menu-item" data-diet="gf vg">
+            <div class="menu-item-header"><h4>Hummus with crispy chickpea &amp; green chilli</h4><span class="menu-price">$12</span></div>
+            <span class="dietary-label">Gluten free</span>
+            <span class="dietary-label">Vegan</span>
+          </article>
+          <article class="menu-item" data-diet="v">
+            <div class="menu-item-header"><h4>Baked tomino with spiced honey &amp; thyme</h4><span class="menu-price">$19</span></div>
+            <span class="dietary-label">Vegetarian</span>
           </article>
         </div>
       </section>
-
-      <!-- CATEGORY 2: LARGER PLATES -->
-      <section class="menu-category" aria-labelledby="large-plates-heading">
-        <h3 id="large-plates-heading">
-          <button type="button" class="category-toggle" aria-expanded="true" aria-controls="large-plates-content">
-            <span>Larger Plates</span>
-
-            <span class="toggle-icon" aria-hidden="true"></span>
-          </button>
-        </h3>
-
-        <div id="large-plates-content" class="menu-content">
-          <article class="menu-item">
-            <div class="menu-item-header">
-              <h4>Roasted Seasonal Vegetables</h4>
-              <span class="menu-price">$32</span>
-            </div>
-
-            <p>
-              Roasted vegetables served with grains and seasonal
-              accompaniments.
-            </p>
-
-            <span class="dietary-label"> Vegetarian </span>
+      <section class="menu-category" aria-labelledby="food-2-heading">
+        <h3 id="food-2-heading"><button type="button" class="category-toggle" aria-expanded="true" aria-controls="food-2-content"><span>Raw</span><span class="toggle-icon" aria-hidden="true"></span></button></h3>
+        <div id="food-2-content" class="menu-content">
+          <article class="menu-item" data-diet="gf df">
+            <div class="menu-item-header"><h4>Sydney Rock oysters with rhubarb mignonette</h4><span class="menu-price">$7 each</span></div>
+            <span class="dietary-label">Gluten free</span>
+            <span class="dietary-label">Dairy free</span>
+            <p class="seafood-origin">Seafood origin: Australia</p>
+          </article>
+          <article class="menu-item" data-diet="gf df">
+            <div class="menu-item-header"><h4>South Coast tuna with tomato, tahini &amp; fragrant chilli oil</h4><span class="menu-price">$33</span></div>
+            <span class="dietary-label">Gluten free</span>
+            <span class="dietary-label">Dairy free</span>
+            <p class="seafood-origin">Seafood origin: Australia</p>
+          </article>
+          <article class="menu-item" data-diet="">
+            <div class="menu-item-header"><h4>Silver trevally with crème fraiche, aji amarillo shoyu, kiwi &amp; jalapeño</h4><span class="menu-price">$32</span></div>
+            <p class="seafood-origin">Seafood origin: Australia</p>
+          </article>
+          <article class="menu-item" data-diet="df">
+            <div class="menu-item-header"><h4>Kingfish with roasted onion, yuzu, ginger &amp; carrot dressing</h4><span class="menu-price">$34</span></div>
+            <span class="dietary-label">Dairy free</span>
+            <p class="seafood-origin">Seafood origin: Australia</p>
+          </article>
+          <article class="menu-item" data-diet="">
+            <div class="menu-item-header"><h4>RAFI’s Raw Plate for two: oysters, trevally, kingfish &amp; tuna</h4><span class="menu-price">$63</span></div>
+            <p class="seafood-origin">Seafood origin: Mixed</p>
           </article>
         </div>
       </section>
-
-      <!-- CATEGORY 3: DESSERTS -->
-      <section class="menu-category" aria-labelledby="desserts-heading">
-        <h3 id="desserts-heading">
-          <button type="button" class="category-toggle" aria-expanded="true" aria-controls="desserts-content">
-            <span>Desserts</span>
-
-            <span class="toggle-icon" aria-hidden="true"></span>
-          </button>
-        </h3>
-
-        <div id="desserts-content" class="menu-content">
-          <article class="menu-item">
-            <div class="menu-item-header">
-              <h4>Seasonal Fruit Dessert</h4>
-              <span class="menu-price">$16</span>
-            </div>
-
-            <p>
-              A seasonal dessert featuring fresh fruit and a sweet
-              accompaniment.
-            </p>
+      <section class="menu-category" aria-labelledby="food-3-heading">
+        <h3 id="food-3-heading"><button type="button" class="category-toggle" aria-expanded="true" aria-controls="food-3-content"><span>Vegetables</span><span class="toggle-icon" aria-hidden="true"></span></button></h3>
+        <div id="food-3-content" class="menu-content">
+          <article class="menu-item" data-diet="gf v dfo">
+            <div class="menu-item-header"><h4>Cucumber with labneh, dried olives, Calabrian chilli &amp; dill</h4><span class="menu-price">$19</span></div>
+            <span class="dietary-label">Gluten free</span>
+            <span class="dietary-label">Vegetarian</span>
+            <span class="dietary-label">Dairy free option available</span>
+          </article>
+          <article class="menu-item" data-diet="gf vg">
+            <div class="menu-item-header"><h4>Mixed leaves with almond, chardonnay dressing &amp; pickled melon</h4><span class="menu-price">$15</span></div>
+            <span class="dietary-label">Gluten free</span>
+            <span class="dietary-label">Vegan</span>
+          </article>
+          <article class="menu-item" data-diet="gf vg">
+            <div class="menu-item-header"><h4>Roasted fioretto with pistachio &amp; tarragon</h4><span class="menu-price">$22</span></div>
+            <span class="dietary-label">Gluten free</span>
+            <span class="dietary-label">Vegan</span>
+          </article>
+          <article class="menu-item" data-diet="df vgo vo gfo">
+            <div class="menu-item-header"><h4>Crispy eggplant with honey, spices &amp; herbs</h4><span class="menu-price">$21</span></div>
+            <span class="dietary-label">Dairy free</span>
+            <span class="dietary-label">Vegan option available</span>
+            <span class="dietary-label">Vegetarian option available</span>
+            <span class="dietary-label">Gluten free option available</span>
+          </article>
+          <article class="menu-item" data-diet="gf vg">
+            <div class="menu-item-header"><h4>Chilled asparagus with sorrel &amp; pine nuts</h4><span class="menu-price">$22</span></div>
+            <span class="dietary-label">Gluten free</span>
+            <span class="dietary-label">Vegan</span>
+          </article>
+          <article class="menu-item" data-diet="gf v">
+            <div class="menu-item-header"><h4>Crispy potatoes with French onion dip</h4><span class="menu-price">$19</span></div>
+            <span class="dietary-label">Gluten free</span>
+            <span class="dietary-label">Vegetarian</span>
+          </article>
+          <article class="menu-item" data-diet="gf vg">
+            <div class="menu-item-header"><h4>Shoestring fries with green aioli</h4><span class="menu-price">$15</span></div>
+            <span class="dietary-label">Gluten free</span>
+            <span class="dietary-label">Vegan</span>
           </article>
         </div>
       </section>
-
-      <!-- End of interactive restaurant menu.
-         Booking functionality is provided
-         in the separate Reservations section. -->
+      <section class="menu-category" aria-labelledby="food-4-heading">
+        <h3 id="food-4-heading"><button type="button" class="category-toggle" aria-expanded="true" aria-controls="food-4-content"><span>Seafood</span><span class="toggle-icon" aria-hidden="true"></span></button></h3>
+        <div id="food-4-content" class="menu-content">
+          <article class="menu-item" data-diet="gf df">
+            <div class="menu-item-header"><h4>King prawns with coconut curry &amp; kismur</h4><span class="menu-price">$56</span></div>
+            <span class="dietary-label">Gluten free</span>
+            <span class="dietary-label">Dairy free</span>
+            <p class="seafood-origin">Seafood origin: Australia</p>
+          </article>
+          <article class="menu-item" data-diet="">
+            <div class="menu-item-header"><h4>Grilled scallops with roasted mushroom, caper &amp; brown butter</h4><span class="menu-price">$14 each</span></div>
+            <p class="seafood-origin">Seafood origin: Australia</p>
+          </article>
+          <article class="menu-item" data-diet="gf df">
+            <div class="menu-item-header"><h4>Fried calamari with green aioli</h4><span class="menu-price">$27</span></div>
+            <span class="dietary-label">Gluten free</span>
+            <span class="dietary-label">Dairy free</span>
+            <p class="seafood-origin">Seafood origin: Imported</p>
+          </article>
+          <article class="menu-item" data-diet="gf df">
+            <div class="menu-item-header"><h4>Grilled octopus with butter beans, coriander &amp; habanero</h4><span class="menu-price">$34</span></div>
+            <span class="dietary-label">Gluten free</span>
+            <span class="dietary-label">Dairy free</span>
+            <p class="seafood-origin">Seafood origin: Australia</p>
+          </article>
+          <article class="menu-item" data-diet="df">
+            <div class="menu-item-header"><h4>Grilled alfonsino with roasted sungold tomatoes, white balsamic &amp; chives</h4><span class="menu-price">$69</span></div>
+            <span class="dietary-label">Dairy free</span>
+            <p class="seafood-origin">Seafood origin: Imported</p>
+          </article>
+          <article class="menu-item" data-diet="gf df">
+            <div class="menu-item-header"><h4>Toothfish with koji, charred lemon salsa &amp; rocket</h4><span class="menu-price">$77</span></div>
+            <span class="dietary-label">Gluten free</span>
+            <span class="dietary-label">Dairy free</span>
+            <p class="seafood-origin">Seafood origin: Australia</p>
+          </article>
+          <article class="menu-item" data-diet="gf">
+            <div class="menu-item-header"><h4>Market fish</h4><span class="menu-price">Market price</span></div>
+            <span class="dietary-label">Gluten free</span>
+            <p class="seafood-origin">Seafood origin: Australia</p>
+          </article>
+        </div>
+      </section>
+      <section class="menu-category" aria-labelledby="food-5-heading">
+        <h3 id="food-5-heading"><button type="button" class="category-toggle" aria-expanded="true" aria-controls="food-5-content"><span>Meat</span><span class="toggle-icon" aria-hidden="true"></span></button></h3>
+        <div id="food-5-content" class="menu-content">
+          <article class="menu-item" data-diet="">
+            <div class="menu-item-header"><h4>Roasted free range chicken with sweetcorn, aji amarillo &amp; shallot salsa</h4><span class="menu-price">$55</span></div>
+          </article>
+          <article class="menu-item" data-diet="gf">
+            <div class="menu-item-header"><h4>Grilled lamb t-bone with green chilli sambal, five spice XO &amp; lemon</h4><span class="menu-price">$60</span></div>
+            <span class="dietary-label">Gluten free</span>
+          </article>
+          <article class="menu-item" data-diet="gf">
+            <div class="menu-item-header"><h4>Grilled pork chop 400g with tare &amp; caper leaves</h4><span class="menu-price">$60</span></div>
+            <span class="dietary-label">Gluten free</span>
+          </article>
+          <article class="menu-item" data-diet="gfo">
+            <div class="menu-item-header"><h4>Grain fed flat iron 300g with black garlic butter</h4><span class="menu-price">$64</span></div>
+            <span class="dietary-label">Gluten free option available</span>
+          </article>
+          <article class="menu-item" data-diet="df gfo">
+            <div class="menu-item-header"><h4>Westholme Wagyu scotch MB6+ 600g with chimichurri</h4><span class="menu-price">$195</span></div>
+            <span class="dietary-label">Dairy free</span>
+            <span class="dietary-label">Gluten free option available</span>
+          </article>
+        </div>
+      </section>
+      <section class="menu-category" aria-labelledby="food-6-heading">
+        <h3 id="food-6-heading"><button type="button" class="category-toggle" aria-expanded="true" aria-controls="food-6-content"><span>Dessert</span><span class="toggle-icon" aria-hidden="true"></span></button></h3>
+        <div id="food-6-content" class="menu-content">
+          <article class="menu-item" data-diet="gf v">
+            <div class="menu-item-header"><h4>Affogato with macadamia gelato &amp; sea salt</h4><span class="menu-price">$12</span></div>
+            <p>Add Brookie’s Mac / $8</p>
+            <span class="dietary-label">Gluten free</span>
+            <span class="dietary-label">Vegetarian</span>
+          </article>
+          <article class="menu-item" data-diet="gf v">
+            <div class="menu-item-header"><h4>Mango, yogurt &amp; passionfruit macaron</h4><span class="menu-price">$20</span></div>
+            <span class="dietary-label">Gluten free</span>
+            <span class="dietary-label">Vegetarian</span>
+          </article>
+          <article class="menu-item" data-diet="gf vg">
+            <div class="menu-item-header"><h4>Coconut granita with pineapple sorbet, tapioca &amp; lime</h4><span class="menu-price">$20</span></div>
+            <span class="dietary-label">Gluten free</span>
+            <span class="dietary-label">Vegan</span>
+          </article>
+          <article class="menu-item" data-diet="gf vo">
+            <div class="menu-item-header"><h4>Guanaja dark chocolate mousse with white chocolate ganache &amp; macadamia gelato</h4><span class="menu-price">$24</span></div>
+            <span class="dietary-label">Gluten free</span>
+            <span class="dietary-label">Vegetarian option available</span>
+          </article>
+          <article class="menu-item" data-diet="v">
+            <div class="menu-item-header"><h4>Australian cheese with crispbread, fruit &amp; honeycomb</h4><span class="menu-price">$17 / $50</span></div>
+            <span class="dietary-label">Vegetarian</span>
+          </article>
+        </div>
+      </section>
+      <p class="menu-notice">Seafood origins are shown as Australia, Imported or Mixed, as indicated on the supplied menu.</p>
+      </div>
+      <div class="menu-group">
+        <p class="menu-group-title">Drinks</p>
+      <section class="menu-category" aria-labelledby="cocktails-heading">
+        <h3 id="cocktails-heading"><button type="button" class="category-toggle" aria-expanded="true" aria-controls="cocktails-content"><span>Cocktails — Classic Creations</span><span class="toggle-icon" aria-hidden="true"></span></button></h3>
+        <div id="cocktails-content" class="menu-content">
+          <article class="menu-item">
+            <div class="menu-item-header"><h4>Fragola Fizz</h4><span class="menu-price">$23</span></div>
+            <p>Archie Rose Vodka, Yuzu Liqueur, Aperol, Strawberry, Agave, Citrus – served short &amp; carbonated. Booze free option $17.</p>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-header"><h4>Seasonal Martini</h4><span class="menu-price">Ask our team</span></div>
+            <p>Ask about our flavour of the month – served neat</p>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-header"><h4>Passionfruit Papa</h4><span class="menu-price">$24</span></div>
+            <p>Four Pillars Rare Dry Gin OR Archie Rose Vodka, Passionfruit, Mint Stem, Prosecco – served neat</p>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-header"><h4>Mango Blanco</h4><span class="menu-price">$24</span></div>
+            <p>Orendain Tequila, Mango, White Miso, Citrus, Foam – served short</p>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-header"><h4>RAFI Horchata</h4><span class="menu-price">$25</span></div>
+            <p>Flor de Caña 7yr Rum, Warm Spiced Horchata, Chilled Coconut Foam – served short &amp; warm</p>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-header"><h4>Midnight in Hanoi</h4><span class="menu-price">$22</span></div>
+            <p>Four Pillars Rare Dry Gin, Blackberry, Vietnamese Mint, Lao Gan Ma Fizz – served spritzed</p>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-header"><h4>Pecan Old Fashioned</h4><span class="menu-price">$26</span></div>
+            <p>Four Roses Bourbon, Roasted Pecan, Burnt Butter, Cayenne, Demerara – served short</p>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-header"><h4>Caña No. 7</h4><span class="menu-price">$24</span></div>
+            <p>Flor de Caña 7yr Rum, Banana, Pandan, Lime – served neat</p>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-header"><h4>Green Apple Highball</h4><span class="menu-price">$24</span></div>
+            <p>Starward Two-Fold Australian Whisky, Spiced Apple, Hōjicha Tea – served tall &amp; carbonated</p>
+          </article>
+        </div>
+      </section>
+      <section class="menu-category" aria-labelledby="wines-heading">
+        <h3 id="wines-heading"><button type="button" class="category-toggle" aria-expanded="true" aria-controls="wines-content"><span>Wines by the glass</span><span class="toggle-icon" aria-hidden="true"></span></button></h3>
+        <div id="wines-content" class="menu-content">
+          <h4 class="wine-category-title">Sparkling — 125ml</h4>
+          <article class="menu-item">
+            <div class="menu-item-header"><h5>Applejack ‘Be Present’ Prosecco</h5><span class="menu-price">$14</span></div>
+            <p>NV, Regional SA</p>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-header"><h5>Clover Hill Tasmanian Cuvée</h5><span class="menu-price">$19</span></div>
+            <p>NV, Pipers River, TAS</p>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-header"><h5>Champagne Louis Roederer ‘Collection 246’</h5><span class="menu-price">$36</span></div>
+            <p>NV, Reims FRA</p>
+          </article>
+          <h4 class="wine-category-title">White — 150ml / 250ml</h4>
+          <article class="menu-item">
+            <div class="menu-item-header"><h5>Vickery ‘Polish Hill River’ Riesling</h5><span class="menu-price">$16 / $26</span></div>
+            <p>2024, Clare Valley, SA</p>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-header"><h5>Te Whare Ra Sauvignon Blanc</h5><span class="menu-price">$17 / $28</span></div>
+            <p>2024, Marlborough, NZ</p>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-header"><h5>Charteris ‘Le Fauve’ Pinot Gris</h5><span class="menu-price">$20 / $33</span></div>
+            <p>2025, Orange, NSW</p>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-header"><h5>Macchialupa Fiano di Avellino</h5><span class="menu-price">$20 / $33</span></div>
+            <p>2024, Campania, ITA</p>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-header"><h5>Marc Bredif Vouvray Chenin Blanc</h5><span class="menu-price">$21 / $34</span></div>
+            <p>2024, Loire Valley FRA</p>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-header"><h5>Pooles Rock ‘Premiere’ Chardonnay</h5><span class="menu-price">$22 / $35</span></div>
+            <p>2023, Hunter Valley, NSW</p>
+          </article>
+          <h4 class="wine-category-title">On Skins — 150ml / 250ml</h4>
+          <article class="menu-item">
+            <div class="menu-item-header"><h5>La Violetta ‘Lounge d’Or’ Gewürz, Vermentino, Riesling</h5><span class="menu-price">$17 / $28</span></div>
+            <p>2024, Great Southern, WA</p>
+          </article>
+          <h4 class="wine-category-title">Rosé — 150ml / 250ml</h4>
+          <article class="menu-item">
+            <div class="menu-item-header"><h5>Caves d’Esclans ‘Whispering Angel’ Cotes de Provence</h5><span class="menu-price">$27 / $44</span></div>
+            <p>2025, Provence, FRA</p>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-header"><h5>Rameau d’Or ‘Petit Amour’ Grenache, Syrah</h5><span class="menu-price">$16 / $26</span></div>
+            <p>2025, Provence, FRA</p>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-header"><h5>Mercer Wines ‘Rosato’ Sangiovese</h5><span class="menu-price">$15 / $24</span></div>
+            <p>2025, Orange, NSW</p>
+          </article>
+          <h4 class="wine-category-title">Red — 150ml / 250ml</h4>
+          <article class="menu-item">
+            <div class="menu-item-header"><h5>Gullyview Estate ‘The Fruitful’ Grenache (chilled)</h5><span class="menu-price">$18 / $29</span></div>
+            <p>2025, Clare Valley, SA</p>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-header"><h5>Shadowfax ‘Macedon’ Pinot Noir</h5><span class="menu-price">$21 / $34</span></div>
+            <p>2023, Macedon Ranges, VIC</p>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-header"><h5>Fighting Gully Road Sangiovese</h5><span class="menu-price">$18 / $29</span></div>
+            <p>2025, Beechworth, VIC</p>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-header"><h5>Jim Barry ‘Lodge Hill’ Shiraz</h5><span class="menu-price">$18 / $29</span></div>
+            <p>2022, Clare Valley, SA</p>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-header"><h5>Two Hands ‘Gnarly Dudes’ Shiraz</h5><span class="menu-price">$19 / $31</span></div>
+            <p>2024, Barossa Valley</p>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-header"><h5>Leeuwin Estate ‘Prelude’ Cabernet Sauvignon</h5><span class="menu-price">$20 / $33</span></div>
+            <p>2023, Margaret River, WA</p>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-header"><h5>Casarena ‘505’ Malbec</h5><span class="menu-price">$19 / $31</span></div>
+            <p>2025, Mendoza, ARG</p>
+          </article>
+          <h4 class="wine-category-title">Coravin White — 150ml</h4>
+          <article class="menu-item">
+            <div class="menu-item-header"><h5>Domaine Bruno Sorg Riesling</h5><span class="menu-price">$31</span></div>
+            <p>2021, Alsace, FR</p>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-header"><h5>Ktima Matsa Malagousia</h5><span class="menu-price">$27</span></div>
+            <p>2024, Attica, GR</p>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-header"><h5>MMAD Vineyard Chenin Blanc</h5><span class="menu-price">$27</span></div>
+            <p>2024, Blewitt Springs, SA</p>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-header"><h5>Pierrick Laroche Chablis ‘Domaine des Hâtes’</h5><span class="menu-price">$33</span></div>
+            <p>2023, Burgundy FRA</p>
+          </article>
+          <h4 class="wine-category-title">Coravin Red — 150ml</h4>
+          <article class="menu-item">
+            <div class="menu-item-header"><h5>Nanny Goat Vineyard ‘Super Nanny’ Pinot Noir</h5><span class="menu-price">$43</span></div>
+            <p>2022, Central Otago, NZ</p>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-header"><h5>Massimo Rivetti Langhe Nebbiolo</h5><span class="menu-price">$29</span></div>
+            <p>2022, Piedmonte, ITA</p>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-header"><h5>David Franz ‘Benjamin’s Promise’ Shiraz</h5><span class="menu-price">$33</span></div>
+            <p>2018, Barrossa Valley, SA</p>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-header"><h5>Château Picque Caillou Pessac-Léognan Cabernet Blend</h5><span class="menu-price">$40</span></div>
+            <p>2018, Bordeaux, FRA</p>
+          </article>
+          <h4 class="wine-category-title">Dessert &amp; Fortified — 75ml</h4>
+          <article class="menu-item">
+            <div class="menu-item-header"><h5>Robert Stein ‘Harvest Gold’ Botrytis Semillon</h5><span class="menu-price">$17</span></div>
+            <p>2023, Mudgee, NSW</p>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-header"><h5>Frogmore Creek ‘Iced’ Riesling</h5><span class="menu-price">$19</span></div>
+            <p>2024, Coal River, TAS</p>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-header"><h5>Carmes de Rieussec Sauternes</h5><span class="menu-price">$23</span></div>
+            <p>2020, Bordeaux, FRA</p>
+          </article>
+          <h4 class="wine-category-title">Dessert &amp; Fortified — 60ml</h4>
+          <article class="menu-item">
+            <div class="menu-item-header"><h5>Rieslingfreak No.7 Fortified</h5><span class="menu-price">$16</span></div>
+            <p>NV, Clare Valley, SA</p>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-header"><h5>Stanton &amp; Killeen ‘Classic’ Muscat</h5><span class="menu-price">$16</span></div>
+            <p>NV, Rutherglen, VIC</p>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-header"><h5>Penfolds ‘Grandfather’ 20YO Tawny</h5><span class="menu-price">$23</span></div>
+            <p>NV, Regional, SA</p>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-header"><h5>Inkwell ‘Black &amp; Blue’ Zinfandel</h5><span class="menu-price">$22</span></div>
+            <p>NV, McLaren Vale, SA</p>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-header"><h5>Toro Albalá ‘Don PX’ Pedro Ximenez</h5><span class="menu-price">$24</span></div>
+            <p>2021, Montilla-Morilles, SP</p>
+          </article>
+        </div>
+      </section>
+      </div>
+      <p class="menu-notice">Menu content supplied for this educational prototype. Confirm current availability, pricing and dietary requirements with the restaurant.</p>
     </section>
+
 
     <!-- ==========================================
             VENUE-SPECIFIC RESERVATIONS
@@ -523,30 +817,41 @@
             - External destination is clearly explained.
             ========================================== -->
 
-    <section id="booking" aria-labelledby="booking-heading">
-      <h2 id="booking-heading">Reservations</h2>
+    
+<!-- ASSESSMENT 3 - 3.08.3: Reservations -->
 
-      <p>Ready to join us at RAFI North Sydney?</p>
+<section id="booking" aria-labelledby="booking-heading">
 
-      <!-- Direct link to RAFI North Sydney's
-                existing SevenRooms reservation page.
+  <div class="reservation-inner">
 
-                No customer information is collected
-                or stored by this prototype.
-            -->
+    <p class="section-eyebrow">Join us at RAFI</p>
 
-      <a href="https://www.sevenrooms.com/explore/rafi/reservations/create/search/" class="booking-button">
-        Book RAFI North Sydney
-      </a>
+    <h2 id="booking-heading">
+      There's a place <em>at our table.</em>
+    </h2>
 
-      <!-- Explain that the booking process
-                continues on an external service. -->
+    <p>
+      Gather your favourite people and discover
+      the RAFI dining experience in North Sydney.
+    </p>
 
-      <p class="booking-notice">
-        Reservations are managed securely through SevenRooms. Selecting the
-        button will take you to their booking website.
-      </p>
-    </section>
+    <a
+      href="https://www.sevenrooms.com/explore/rafi/reservations/create/search/"
+      class="booking-button"
+    >
+      Book a Table
+    </a>
+
+    <p class="booking-notice">
+      Reservations are managed through SevenRooms.
+      Selecting the button will take you to their
+      external booking website.
+    </p>
+
+  </div>
+
+</section>
+
 
     <!-- ==========================================
      CONTACT AND ENQUIRY FORM - ENTRY 007
@@ -568,9 +873,25 @@
      ========================================== -->
 
     <section id="contact" aria-labelledby="contact-heading">
-      <h2 id="contact-heading">Contact RAFI North Sydney</h2>
+      <p class="section-eyebrow">Get in touch</p>
 
-      <p>Have a question? Send us an enquiry.</p>
+<h2 id="contact-heading">
+  We'd love to <em>hear from you.</em>
+</h2>
+
+<p>
+  Have a question about dining with us, dietary
+  requirements or an upcoming celebration?
+  Get in touch with our team.
+</p>
+
+<div class="telephone-contact">
+  <p>Prefer to speak with our team?</p>
+
+  <a href="tel:+61283762900">
+    (02) 8376 2900
+  </a>
+</div>
 
       <p class="form-disclaimer">
         Prototype demonstration only. No enquiry will actually be sent. Please

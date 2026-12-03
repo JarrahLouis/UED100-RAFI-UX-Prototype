@@ -1351,3 +1351,45 @@ The visual and multimedia redesign has achieved its interim overall performance 
 
 **Next step:**  
 3.08 – Menu and Navigation Improvements.
+
+---
+
+## Entry 3.08 – Menu, Navigation and Contact Improvements
+
+**Date:** 3 December 2026
+
+**Objective:**  
+Address identified shortcomings in menu content, dietary information, navigation efficiency and customer contact options.
+
+**Actions completed:**
+- Replaced the four illustrative menu items with 33 authentic RAFI food dishes.
+- Incorporated nine cocktails and 36 wine selections.
+- Preserved authentic pricing, dietary classifications and seafood provenance information.
+- Retained the restaurant's allergen disclaimer.
+- Implemented interactive dietary filtering.
+- Distinguished between existing dietary suitability and alternative preparations.
+- Introduced accessible dietary filter result announcements.
+- Added subtle accordion and mobile navigation opening animations.
+- Implemented persistent header navigation.
+- Revised navigation order to reflect the page structure.
+- Restyled the reservation and contact sections.
+- Retained the external SevenRooms booking destination.
+- Introduced a clickable telephone contact option.
+- Preserved the demonstration-only enquiry form.
+
+**Design rationale:**  
+All baseline participants identified insufficient menu content. The expanded menu addresses this finding while dietary filtering provides meaningful additional functionality. Persistent navigation supports efficient access to key sections as the website has increased in length.
+
+The telephone contact option directly responds to participant 09's stated preference for speaking with restaurant staff rather than booking online.
+
+**Scope management:**  
+Development was deliberately limited to content and functionality relevant to the assessment requirements and identified usability findings. A complete commercial website reconstruction, additional menu sourcing, backend integration and unnecessary architectural complexity were excluded.
+
+**Testing:**  
+Interim regression testing was conducted throughout implementation. Final accessibility, performance, cross-browser and participant validation will follow completion of the remaining refinements.
+
+**Outcome:**  
+The prototype now provides a substantially more authentic and informative restaurant experience while retaining its original core functionality.
+
+**Next step:**  
+3.09 – Accessibility, Security and Final Refinements.

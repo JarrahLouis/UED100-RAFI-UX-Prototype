@@ -515,3 +515,111 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
 });
+
+/* ==========================================
+   ASSESSMENT 3 - ENTRY 3.08.2
+   DIETARY FILTERING
+   ========================================== */
+
+document.addEventListener("DOMContentLoaded", () => {
+
+  const filterPanel = document.getElementById("dietary-filter");
+  const select = document.getElementById("dietary-select");
+  const includeOptions = document.getElementById("include-options");
+  const results = document.getElementById("dietary-results");
+  const foodMenu = document.getElementById("food-menu");
+
+  if (!filterPanel || !select || !includeOptions ||
+      !results || !foodMenu) {
+    return;
+  }
+
+  const categories = foodMenu.querySelectorAll(".menu-category");
+  const dishes = foodMenu.querySelectorAll(".menu-item[data-diet]");
+
+  function matchesDiet(dish, requirement) {
+
+    if (requirement === "all") {
+      return true;
+    }
+
+    const tags = dish.dataset.diet.trim().split(/\s+/);
+
+    // Match the supplied dietary classifications.
+
+    if (tags.includes(requirement)) {
+      return true;
+    }
+
+    // Vegan dishes also satisfy vegetarian requirements.
+
+    if (requirement === "v" && tags.includes("vg")) {
+      return true;
+    }
+
+    // Include alternative preparations only when requested.
+
+    if (includeOptions.checked) {
+
+      if (tags.includes(requirement + "o")) {
+        return true;
+      }
+
+      if (requirement === "v" && tags.includes("vgo")) {
+        return true;
+      }
+
+    }
+
+    return false;
+  }
+
+  function applyDietaryFilter() {
+
+    const requirement = select.value;
+    let visibleCount = 0;
+
+    dishes.forEach((dish) => {
+
+      const matches = matchesDiet(dish, requirement);
+
+      dish.hidden = !matches;
+
+      if (matches) {
+        visibleCount++;
+      }
+
+    });
+
+    categories.forEach((category) => {
+
+      const matchingDishes = category.querySelectorAll(
+        ".menu-item[data-diet]:not([hidden])"
+      );
+
+      category.hidden = matchingDishes.length === 0;
+
+    });
+
+    results.textContent =
+      `Showing ${visibleCount} of ${dishes.length} food dishes.`;
+
+    if (visibleCount === 0) {
+      results.textContent +=
+        " Please contact our team to discuss your requirements.";
+    }
+
+  }
+
+  select.addEventListener("change", applyDietaryFilter);
+
+  includeOptions.addEventListener("change", applyDietaryFilter);
+
+  // Progressive enhancement: only display the
+  // filter when JavaScript is available.
+
+  filterPanel.hidden = false;
+
+  applyDietaryFilter();
+
+});
