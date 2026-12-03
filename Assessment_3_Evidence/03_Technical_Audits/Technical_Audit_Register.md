@@ -723,3 +723,28 @@ The revised prototype retained its established security and privacy behaviours w
 No outstanding security defects were identified within the scope of the conducted tests.
 
 **Status:** Ready for final validation.
+
+---
+
+## Final Cross-Browser Validation
+
+**Date:** 3 December 2026
+
+**Development reference:** 3.10
+
+**Objective:**  
+Verify consistent presentation and functionality across supported browsers following completion of prototype development.
+
+**Testing environment:**  
+Windows, Microsoft Edge and Mozilla Firefox, using the same browser versions as the baseline evaluation. Desktop and emulated mobile viewports were tested.
+
+| Test | Edge | Firefox |
+|---|---|---|
+| Logo, header and hero presentation | Pass | Pass |
+| Restaurant introduction layout | Pass | Pass |
+| Gallery layout and image loading | Pass | Pass |
+| Gallery enlargement and dismissal | Pass | Pass |
+| Menu accordion functionality | Pass | Pass |
+| Dietary filtering and options checkbox | Pass | Pass |
+| Persistent navigation and section links | Pass | Pass |
+| Responsive
