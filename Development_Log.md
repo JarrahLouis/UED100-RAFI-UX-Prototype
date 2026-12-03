@@ -1182,3 +1182,53 @@ The prototype now provides a substantially richer initial visual experience whil
 
 **Next step:**  
 Develop the restaurant introduction and experience sections.
+
+---
+
+## Entry 3.07.6 – Restaurant Introduction and Editorial Composition
+
+**Date:** 3 December 2026
+
+**Recommendations addressed:** R01, R03, R04
+
+**Objective:**  
+Improve the communication of the restaurant's identity, atmosphere and dining experience through an editorial combination of authentic photography and engaging written content.
+
+**Actions completed:**
+- Introduced a dedicated restaurant introduction section.
+- Implemented an asymmetrical two-column desktop layout using CSS Grid.
+- Developed a responsive single-column mobile layout.
+- Incorporated authentic photography of the RAFI Arbour.
+- Implemented lazy loading and explicit image dimensions.
+- Refined introductory copy to communicate the social dining experience.
+- Introduced contrasting italic typography to strengthen visual hierarchy.
+- Added an About navigation destination.
+- Introduced an editorial menu link with subtle interaction animation and reduced-motion support.
+
+**Technical results:**
+
+| Metric | Desktop | Mobile |
+|---|---|---|
+| Total page transfer | 560 kB | 376 kB |
+| Network requests | 8 | 8 |
+| Arbour image transfer | 180 kB | 180 kB |
+| Successful image requests | 4/4 | 4/4 |
+
+**Design rationale:**  
+Baseline participants unanimously identified insufficient content to make the restaurant enticing. The introduction section addresses this finding by communicating the venue's atmosphere and personality rather than focusing exclusively on transactional functionality.
+
+The combination of authentic photography, editorial typography and restaurant storytelling is intended to improve visual engagement, perceived professionalism and interest in visiting the venue.
+
+**Further refinement opportunities:**
+- Consider a smaller mobile variant of the Arbour photograph.
+- Monitor overall page length and navigation efficiency as additional sections are introduced.
+
+**Evidence:**
+- 3.07.6_Introduction_Desktop.png
+- 3.07.6_Introduction_Mobile.png
+
+**Outcome:**  
+The prototype now incorporates a responsive editorial introduction that communicates the restaurant experience and provides a natural transition between the hero section and subsequent content.
+
+**Next step:**  
+Develop a responsive photographic gallery showcasing the restaurant's food, beverages and dining environments.

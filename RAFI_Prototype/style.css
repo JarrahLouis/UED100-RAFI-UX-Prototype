@@ -1470,3 +1470,191 @@ main .hero {
     transition: none;
   }
 }
+
+
+/* ==========================================
+   ASSESSMENT 3 - ENTRY 3.07.6
+   RESTAURANT INTRODUCTION AND STORYTELLING
+
+   Recommendations: R01, R03, R04
+   ========================================== */
+
+/* Override original section card styling */
+
+main > section.restaurant-intro {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: clamp(48px, 7vw, 112px) 32px;
+
+  background-color: var(--brand-ivory);
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* Editorial two-column layout */
+
+.intro-inner {
+  max-width: var(--content-width);
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(32px, 6vw, 96px);
+}
+
+/* Restaurant photography */
+
+.intro-image {
+  margin: 0;
+  overflow: hidden;
+}
+
+.intro-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+
+  object-fit: cover;
+  object-position: center;
+  border-radius: 0;
+}
+
+/* Shared editorial section typography */
+
+.section-eyebrow {
+  margin: 0 0 20px;
+
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+
+  color: var(--brand-burnt-orange);
+}
+
+/* Introduction content */
+
+.intro-content {
+  max-width: 520px;
+}
+
+.intro-content h2 {
+  margin: 0 0 28px;
+
+  font-family: var(--font-heading);
+  font-size: clamp(38px, 4.5vw, 64px);
+  font-weight: 400;
+  line-height: 1.12;
+
+  color: var(--brand-charcoal);
+}
+
+.intro-content h2 em {
+  font-weight: 400;
+  color: var(--brand-olive);
+}
+
+.intro-content p:not(.section-eyebrow) {
+  margin: 0 0 20px;
+
+  font-size: 16px;
+  line-height: 1.8;
+  color: var(--brand-charcoal);
+}
+
+.intro-content p.intro-lead {
+  font-size: 19px;
+  line-height: 1.6;
+}
+
+/* Reusable editorial text link */
+
+.editorial-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+
+  min-height: 44px;
+  margin-top: 12px;
+  padding: 10px 0;
+
+  color: var(--brand-burnt-orange);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  text-decoration: none;
+
+  border-bottom: 1px solid currentColor;
+}
+
+.editorial-link span {
+  font-size: 20px;
+  transition: transform 0.2s ease;
+}
+
+.editorial-link:hover {
+  color: var(--brand-olive);
+}
+
+.editorial-link:hover span {
+  transform: translateX(5px);
+}
+
+.editorial-link:focus-visible {
+  outline: 3px solid #2459A6;
+  outline-offset: 5px;
+}
+
+/* ==========================================
+   RESPONSIVE INTRODUCTION
+   ========================================== */
+
+@media (max-width: 767px) {
+
+  main > section.restaurant-intro {
+    padding: 48px 24px;
+  }
+
+  .intro-inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+
+  .intro-image img {
+    aspect-ratio: 4 / 3;
+  }
+
+  .intro-content {
+    max-width: none;
+  }
+
+  .intro-content h2 {
+    font-size: clamp(36px, 9vw, 48px);
+    margin-bottom: 24px;
+  }
+
+  .intro-content p.intro-lead {
+    font-size: 18px;
+  }
+
+  .section-eyebrow {
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+}
+
+/* Respect reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+  .editorial-link span {
+    transition: none;
+  }
+
+  .editorial-link:hover span {
+    transform: none;
+  }
+}
